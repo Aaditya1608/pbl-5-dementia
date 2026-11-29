@@ -66,7 +66,7 @@ class PatientDetailsResponse(BaseModel):
     patient_id: str
     email: str
     full_name: str
-    dob: str
+    dob: date
 
 class CaregiverDetailsResponse(BaseModel):
     caregiver_id: str
