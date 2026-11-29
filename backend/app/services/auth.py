@@ -8,7 +8,7 @@ from app.models.revoked_tokens import RevokedTokens
 from app.models.user import User, UserRole
 from app.models.patients import Patient
 from app.models.caregivers import Caregiver
-from app.schemas.user import ( PatientRegisterRequest, PatientResponse, CaregiverRegisterRequest, CaregiverResponse, UserLoginRequest, UserLoginResponse )
+from app.schemas.user import ( CaregiverDetailsResponse, PatientDetailsResponse, PatientRegisterRequest, PatientResponse, CaregiverRegisterRequest, CaregiverResponse, UserLoginRequest, UserLoginResponse )
 from app.core.security import password_hasher
 def register_patient(payload: PatientRegisterRequest,db: Session):
     existing_email = db.query(User).filter(User.email == payload.email).first()
@@ -199,4 +199,49 @@ def revoke_token(db: Session, payload: dict):
     db.add(revoked_token)
     db.commit()
 
+
+def get_patient_details(db: Session,current_user: User):
+    if not current_user.role == UserRole.PATIENT :
+            raise HTTPException(
+                status_code=status.HTTP_403_FORBIDDEN,
+                detail="The user is not a patient!"
+            )
     
+    patient = db.query(Patient).filter(
+            Patient.user_id == current_user.id
+        ).first()
+    
+    if not patient:
+        raise HTTPException(
+            status_code=status.HTTP_404_NOT_FOUND,
+            detail="The user not found!"
+        )
+    return PatientDetailsResponse(
+        patient_id=patient.id,
+        email=current_user.email,
+        full_name=patient.full_name,
+        dob=patient.dob
+    )
+
+def get_caregiver_details(db: Session,current_user: User):
+    if not current_user.role == UserRole.CAREGIVER :
+            raise HTTPException(
+                status_code=status.HTTP_403_FORBIDDEN,
+                detail="The user is not a caregiver!"
+            )
+    
+    caregiver = db.query(Caregiver).filter(
+            Caregiver.user_id == current_user.id
+        ).first()
+    
+    if not caregiver:
+        raise HTTPException(
+            status_code=status.HTTP_404_NOT_FOUND,
+            detail="The user not found!"
+        )
+    return CaregiverDetailsResponse(
+        caregiver_id=caregiver.id,
+        email=current_user.email,
+        full_name=caregiver.full_name,
+        phone_number=caregiver.phone_number
+    )

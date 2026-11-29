@@ -31,11 +31,11 @@
         android:layout_marginTop="32dp"
         android:text="Date of Birth"
         android:textSize="16sp"
-        app:layout_constraintTop_toBottomOf="@id/fullName"
+        app:layout_constraintTop_toBottomOf="@id/emailLogin"
         tools:layout_editor_absoluteX="32dp" />
 
     <EditText
-        android:id="@+id/fullName"
+        android:id="@+id/emailLogin"
         android:layout_width="0dp"
         android:layout_height="wrap_content"
         android:layout_marginTop="4dp"
@@ -48,7 +48,7 @@
         app:layout_constraintTop_toBottomOf="@id/nameLabel" />
 
     <EditText
-        android:id="@+id/dob"
+        android:id="@+id/passLogin"
         android:layout_width="0dp"
         android:layout_height="wrap_content"
         android:layout_marginTop="4dp"
@@ -62,14 +62,14 @@
         app:layout_constraintTop_toBottomOf="@id/dobLabel" />
 
     <Button
-        android:id="@+id/register"
+        android:id="@+id/loginUser"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_marginTop="44dp"
         android:text="Register"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@id/dob" />
+        app:layout_constraintTop_toBottomOf="@id/passLogin" />
 
     <TextView
         android:id="@+id/nameLabel"

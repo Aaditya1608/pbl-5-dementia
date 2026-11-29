@@ -5,8 +5,8 @@ from sqlalchemy.orm import Session
 from app.core.database import get_db
 from app.core.security import decode_access_token
 from app.dependencies.auth import get_current_user,security
-from app.schemas.user import PatientRegisterRequest, PatientResponse, CaregiverRegisterRequest, CaregiverResponse, UserLoginRequest, UserLoginResponse, UserDetails
-from app.services.auth import register_patient, register_caregiver, login, revoke_token
+from app.schemas.user import CaregiverDetailsResponse, PatientDetailsResponse, PatientRegisterRequest, PatientResponse, CaregiverRegisterRequest, CaregiverResponse, UserLoginRequest, UserLoginResponse, UserDetails
+from app.services.auth import get_caregiver_details, get_patient_details, register_patient, register_caregiver, login, revoke_token
 
 router = APIRouter(prefix='/auth',tags=["Auth"])
 
@@ -75,4 +75,25 @@ def logout(
     return {
         "message": "Logged out successfully"
     }
-    
+
+@router.get(
+    "/patient/me",
+    response_model=PatientDetailsResponse,
+    status_code=status.HTTP_200_OK
+)
+def get_patient(
+    db: Session = Depends(get_db),
+    current_user = Depends(get_current_user)
+):
+    return get_patient_details(db=db,current_user=current_user)
+
+@router.get(
+    "/caregiver/me",
+    response_model=CaregiverDetailsResponse,
+    status_code=status.HTTP_200_OK
+)
+def get_patient(
+    db: Session = Depends(get_db),
+    current_user = Depends(get_current_user)
+):
+    return get_caregiver_details(db=db,current_user=current_user)

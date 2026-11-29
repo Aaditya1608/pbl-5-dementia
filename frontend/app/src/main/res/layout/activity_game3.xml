@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".auth.LoginActivity">
+
+
+    <com.google.android.material.card.MaterialCardView
+        android:id="@+id/card_game3"
+        android:layout_width="414dp"
+        android:layout_height="526dp"
+        android:layout_marginBottom="36dp"
+        android:clickable="true"
+        android:focusable="true"
+        app:cardBackgroundColor="#AECFDF"
+        app:cardCornerRadius="24dp"
+        app:cardElevation="0dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.4"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.239"
+        app:strokeColor="#32161F"
+        app:strokeWidth="2dp">
+
+
+        <TextView
+            android:id="@+id/title3"
+            android:layout_width="372dp"
+            android:layout_height="55dp"
+            android:layout_marginLeft="20dp"
+            android:layout_marginTop="20dp"
+            android:fontFamily="monospace"
+            android:text="Object Recognition"
+            android:textSize="34sp" />
+
+        <TextView
+            android:id="@+id/desc3"
+            android:layout_width="370dp"
+            android:layout_height="102dp"
+            android:layout_marginLeft="20dp"
+            android:layout_marginTop="100dp"
+            android:fontFamily="monospace"
+            android:text="Identify objects from images by selecting the correct answer."
+            android:textSize="20sp" />
+
+        <TextView
+            android:id="@+id/instTitle3"
+            android:layout_width="370dp"
+            android:layout_height="102dp"
+            android:layout_marginLeft="20dp"
+            android:layout_marginTop="200dp"
+            android:fontFamily="monospace"
+            android:text="Instructions"
+            android:textSize="20sp" />
+
+        <TextView
+            android:id="@+id/inst3"
+            android:layout_width="370dp"
+            android:layout_height="248dp"
+            android:layout_marginLeft="20dp"
+            android:layout_marginTop="220dp"
+            android:fontFamily="monospace"
+            android:text="\n1.Look carefully at the object shown on the screen.\n2. Think about what the object is.\n3.Select the correct answer from the options provided.\n4.If your answer is correct, you will move to the next question.\n5.Continue identifying the objects until the game is completed."
+            android:textSize="16sp" />
+    </com.google.android.material.card.MaterialCardView>
+
+    <Button
+        android:id="@+id/play3"
+        android:layout_width="400dp"
+        android:layout_height="100dp"
+        android:fontFamily="monospace"
+        android:text="Play"
+        android:textSize="34sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.454"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.941"></Button>
+
+
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

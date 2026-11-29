@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".auth.LoginActivity">
+
+
+    <com.google.android.material.card.MaterialCardView
+        android:id="@+id/card_game1"
+        android:layout_width="414dp"
+        android:layout_height="526dp"
+        android:layout_marginBottom="36dp"
+        android:clickable="true"
+        android:focusable="true"
+        app:cardBackgroundColor="#AECFDF"
+        app:cardCornerRadius="24dp"
+        app:cardElevation="0dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.4"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.239"
+        app:strokeColor="#32161F"
+        app:strokeWidth="2dp">
+
+
+        <TextView
+            android:id="@+id/title1"
+            android:layout_width="284dp"
+            android:layout_height="55dp"
+            android:layout_marginLeft="20dp"
+            android:layout_marginTop="20dp"
+            android:fontFamily="monospace"
+            android:text="Memory Match"
+            android:textSize="34sp" />
+
+        <TextView
+            android:id="@+id/desc1"
+            android:layout_width="370dp"
+            android:layout_height="102dp"
+            android:layout_marginLeft="20dp"
+            android:layout_marginTop="100dp"
+            android:fontFamily="monospace"
+            android:text="Find matching pairs of cards by remembering the location of previously revealed images."
+            android:textSize="20sp" />
+
+        <TextView
+            android:id="@+id/instTitle1"
+            android:layout_width="370dp"
+            android:layout_height="102dp"
+            android:layout_marginLeft="20dp"
+            android:layout_marginTop="200dp"
+            android:fontFamily="monospace"
+            android:text="Instructions"
+            android:textSize="20sp" />
+
+        <TextView
+            android:id="@+id/inst1"
+            android:layout_width="370dp"
+            android:layout_height="248dp"
+            android:layout_marginLeft="20dp"
+            android:layout_marginTop="220dp"
+            android:fontFamily="monospace"
+            android:text="\n1. Tap a card to reveal the image.\n2. Tap another card to reveal its image.\n3. If both images match, the cards will remain open.\n4. If the images do not match, they will turn face down again.\n5. Remember the images and their positions.\n6. Continue until all pairs are matched."
+            android:textSize="16sp" />
+    </com.google.android.material.card.MaterialCardView>
+
+    <Button
+        android:id="@+id/play1"
+        android:layout_width="400dp"
+        android:layout_height="100dp"
+        android:fontFamily="monospace"
+        android:text="Play"
+        android:textSize="34sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.454"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.941"></Button>
+
+
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

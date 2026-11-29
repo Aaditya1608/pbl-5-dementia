@@ -61,3 +61,15 @@ class UserDetails(BaseModel):
     message: str
     user_id: str
     role: str
+
+class PatientDetailsResponse(BaseModel):
+    patient_id: str
+    email: str
+    full_name: str
+    dob: str
+
+class CaregiverDetailsResponse(BaseModel):
+    caregiver_id: str
+    email: str
+    full_name: str
+    phone_number: str
