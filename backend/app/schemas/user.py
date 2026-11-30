@@ -1,5 +1,6 @@
 from datetime import date
 from pydantic import BaseModel, ConfigDict, EmailStr, Field
+from uuid import UUID
 
 
 class PatientRegisterRequest(BaseModel):
@@ -63,13 +64,13 @@ class UserDetails(BaseModel):
     role: str
 
 class PatientDetailsResponse(BaseModel):
-    patient_id: str
+    patient_id: UUID
     email: str
     full_name: str
     dob: date
 
 class CaregiverDetailsResponse(BaseModel):
-    caregiver_id: str
+    caregiver_id: UUID
     email: str
     full_name: str
     phone_number: str
