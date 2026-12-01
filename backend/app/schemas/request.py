@@ -13,6 +13,7 @@ class CaregiverResponse(BaseModel):
     status: str
 
 class PatientResponses(BaseModel):
+    request_id:UUID
     caregiver_id: UUID
     caregiver_name: str
     caregiver_email: EmailStr

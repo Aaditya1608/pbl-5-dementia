@@ -113,6 +113,7 @@ def get_patients_requests(db: Session, current_user: User):
 
         responses.append(
             PatientResponses(
+                request_id=request.id,
                 caregiver_id=caregiver.id,
                 caregiver_name=caregiver.full_name,
                 caregiver_email=caregiver_user.email,
