@@ -4,11 +4,21 @@ import android.os.Bundle;
 
 import androidx.fragment.app.Fragment;
 
+import android.util.Log;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
+import android.widget.TextView;
+import android.widget.Toast;
 
 import com.example.cameraapp.R;
+import com.example.cameraapp.network.ApiService;
+import com.example.cameraapp.network.RetrofitClient;
+import com.example.cameraapp.network.profile.PatientProfileResponse;
+
+import retrofit2.Call;
+import retrofit2.Callback;
+import retrofit2.Response;
 
 /**
  * A simple {@link Fragment} subclass.
@@ -16,7 +26,7 @@ import com.example.cameraapp.R;
  * create an instance of this fragment.
  */
 public class ProfileFragment extends Fragment {
-
+    private TextView ppFullName, ppEmail, ppDob;
     // TODO: Rename parameter arguments, choose names that match
     // the fragment initialization parameters, e.g. ARG_ITEM_NUMBER
     private static final String ARG_PARAM1 = "param1";
@@ -60,7 +70,63 @@ public class ProfileFragment extends Fragment {
     @Override
     public View onCreateView(LayoutInflater inflater, ViewGroup container,
                              Bundle savedInstanceState) {
-        // Inflate the layout for this fragment
-        return inflater.inflate(R.layout.fragment_profile, container, false);
+        View view = inflater.inflate(R.layout.fragment_profile, container, false);
+        ppDob = view.findViewById(R.id.ppDob);
+        ppEmail = view.findViewById(R.id.ppEmail);
+        ppFullName = view.findViewById(R.id.ppFullName);
+
+        getPatientProfile();
+        return view;
+    }
+    private void getPatientProfile(){
+        ApiService apiService = RetrofitClient.getApiService(requireContext());
+
+        Call<PatientProfileResponse> call= apiService.getPatientDetails();
+
+        call.enqueue(new Callback<PatientProfileResponse>() {
+            @Override
+            public void onResponse(
+                    Call<PatientProfileResponse> call,
+                    Response<PatientProfileResponse> response) {
+
+                if (response.isSuccessful() && response.body() != null) {
+
+                    PatientProfileResponse patient = response.body();
+
+                    ppFullName.setText(patient.getPatientFullName());
+                    ppEmail.setText(patient.getPatientEmail());
+                    ppDob.setText(patient.getDob());
+
+                    Log.d("PROFILE_API", "Profile loaded successfully");
+
+                } else {
+
+                    Log.e("PROFILE_API", "HTTP Code: " + response.code());
+
+                    if (response.errorBody() != null) {
+                        try {
+                            Log.e("PROFILE_API", "Error Body: " + response.errorBody().string());
+                        } catch (Exception e) {
+                            Log.e("PROFILE_API", "Could not read error body", e);
+                        }
+                    }
+
+                    Toast.makeText(
+                            requireContext(),
+                            "Failed to load profile. HTTP " + response.code(),
+                            Toast.LENGTH_LONG
+                    ).show();
+                }
+            }
+
+            @Override
+            public void onFailure(Call<PatientProfileResponse> call, Throwable throwable) {
+                Toast.makeText(
+                        requireContext(),
+                        "Network error: " + throwable.getMessage(),
+                        Toast.LENGTH_LONG
+                ).show();
+            }
+        });
     }
 }

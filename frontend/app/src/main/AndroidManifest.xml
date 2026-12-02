@@ -56,6 +56,12 @@
             android:exported="false"
             android:windowSoftInputMode="adjustResize" />
         <activity
+            android:name=".dashboard.patient.games.memorymatch.MemoryMatchGameActivity"
+            android:exported="false" />
+        <activity
+            android:name=".dashboard.patient.games.memorymatch.MemoryMatchResultsActivity"
+            android:exported="false" />
+        <activity
             android:name=".games.Game2Activity"
             android:exported="false"
             android:windowSoftInputMode="adjustResize" />
@@ -63,6 +69,9 @@
             android:name=".games.Game3Activity"
             android:exported="false"
             android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".dashboard.patient.GameHistoryDetailsActivity"
+            android:exported="false" />
     </application>
 
 </manifest>

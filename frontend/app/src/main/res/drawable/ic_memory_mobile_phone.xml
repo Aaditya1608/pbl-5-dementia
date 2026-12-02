@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+
+    <!-- Phone body -->
+    <path
+        android:pathData="M36,16 L84,16 Q91,16 91,23 L91,97 Q91,104 84,104 L36,104 Q29,104 29,97 L29,23 Q29,16 36,16 Z"
+        android:fillColor="#B8CBE6"
+        android:strokeColor="#3A2D32"
+        android:strokeWidth="3.2"
+        android:strokeLineJoin="round" />
+
+    <!-- Screen area -->
+    <path
+        android:pathData="M38,27 L82,27 Q84,27 84,29 L84,88 Q84,90 82,90 L38,90 Q36,90 36,88 L36,29 Q36,27 38,27 Z"
+        android:fillColor="#EAF3FA"
+        android:strokeColor="#3A2D32"
+        android:strokeWidth="2.4"
+        android:strokeLineJoin="round" />
+
+    <!-- Top speaker slot -->
+    <path
+        android:pathData="M52,21.5 L68,21.5"
+        android:fillColor="#00000000"
+        android:strokeColor="#3A2D32"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round" />
+
+    <!-- Simple pastel app icon blocks on screen (no text) -->
+    <path
+        android:pathData="M44,36 L56,36 Q58,36 58,38 L58,50 Q58,52 56,52 L44,52 Q42,52 42,50 L42,38 Q42,36 44,36 Z"
+        android:fillColor="#F6D6AD"
+        android:strokeColor="#3A2D32"
+        android:strokeWidth="2" />
+    <path
+        android:pathData="M64,36 L76,36 Q78,36 78,38 L78,50 Q78,52 76,52 L64,52 Q62,52 62,50 L62,38 Q62,36 64,36 Z"
+        android:fillColor="#B8D8BA"
+        android:strokeColor="#3A2D32"
+        android:strokeWidth="2" />
+    <path
+        android:pathData="M44,59 L76,59 Q78,59 78,61 L78,74 Q78,76 76,76 L44,76 Q42,76 42,74 L42,61 Q42,59 44,59 Z"
+        android:fillColor="#F2C6C2"
+        android:strokeColor="#3A2D32"
+        android:strokeWidth="2" />
+
+    <!-- Home button -->
+    <path
+        android:pathData="M60,94 A3.2,3.2 0 1,1 59.99,94 Z"
+        android:fillColor="#FFFDF9"
+        android:strokeColor="#3A2D32"
+        android:strokeWidth="2.2" />
+</vector>

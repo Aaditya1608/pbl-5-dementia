@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="96dp"
+    android:height="96dp"
+    android:viewportWidth="96"
+    android:viewportHeight="96">
+
+    <!-- Subtle soft frame -->
+    <path
+        android:pathData="M14,14 L82,14 Q86,14 86,18 L86,78 Q86,82 82,82 L14,82 Q10,82 10,78 L10,18 Q10,14 14,14 Z"
+        android:fillColor="#00000000"
+        android:strokeColor="#87AFC4"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Outer pastel diamond -->
+    <path
+        android:pathData="M48,18 L78,48 L48,78 L18,48 Z"
+        android:fillColor="#D8EAF3"
+        android:strokeColor="#6E99B0"
+        android:strokeWidth="2.2"
+        android:strokeLineJoin="round" />
+
+    <!-- Four calm botanical petals around center -->
+    <path
+        android:pathData="M48,26 C53,33 53,41 48,48 C43,41 43,33 48,26 Z"
+        android:fillColor="#F4FAFD"
+        android:strokeColor="#6E99B0"
+        android:strokeWidth="2"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M48,70 C53,63 53,55 48,48 C43,55 43,63 48,70 Z"
+        android:fillColor="#F4FAFD"
+        android:strokeColor="#6E99B0"
+        android:strokeWidth="2"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M26,48 C33,43 41,43 48,48 C41,53 33,53 26,48 Z"
+        android:fillColor="#F4FAFD"
+        android:strokeColor="#6E99B0"
+        android:strokeWidth="2"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M70,48 C63,43 55,43 48,48 C55,53 63,53 70,48 Z"
+        android:fillColor="#F4FAFD"
+        android:strokeColor="#6E99B0"
+        android:strokeWidth="2"
+        android:strokeLineJoin="round" />
+
+    <!-- Center dot -->
+    <path
+        android:pathData="M48,43 A5,5 0 1,1 47.99,43 Z"
+        android:fillColor="#8CB6CC"
+        android:strokeColor="#6E99B0"
+        android:strokeWidth="1.8" />
+
+    <!-- Corner accent dots -->
+    <path
+        android:pathData="M21,21 A2.5,2.5 0 1,1 20.99,21 Z"
+        android:fillColor="#8CB6CC" />
+    <path
+        android:pathData="M75,21 A2.5,2.5 0 1,1 74.99,21 Z"
+        android:fillColor="#8CB6CC" />
+    <path
+        android:pathData="M21,75 A2.5,2.5 0 1,1 20.99,75 Z"
+        android:fillColor="#8CB6CC" />
+    <path
+        android:pathData="M75,75 A2.5,2.5 0 1,1 74.99,75 Z"
+        android:fillColor="#8CB6CC" />
+</vector>

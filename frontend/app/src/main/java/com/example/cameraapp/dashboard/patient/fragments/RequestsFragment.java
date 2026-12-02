@@ -1,66 +1,236 @@
 package com.example.cameraapp.dashboard.patient.fragments;
 
 import android.os.Bundle;
-
-import androidx.fragment.app.Fragment;
-
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
+import android.widget.TextView;
+import android.widget.Toast;
+
+import androidx.annotation.NonNull;
+import androidx.annotation.Nullable;
+import androidx.fragment.app.Fragment;
+import androidx.recyclerview.widget.LinearLayoutManager;
+import androidx.recyclerview.widget.RecyclerView;
 
 import com.example.cameraapp.R;
+import com.example.cameraapp.dashboard.patient.adapters.CaregiverRequestsAdapter;
+import com.example.cameraapp.network.ApiService;
+import com.example.cameraapp.network.RetrofitClient;
+import com.example.cameraapp.network.requests.CaregiverRequestAction;
+import com.example.cameraapp.network.requests.PatientRequestsResponse;
 
-/**
- * A simple {@link Fragment} subclass.
- * Use the {@link RequestsFragment#newInstance} factory method to
- * create an instance of this fragment.
- */
+import java.util.ArrayList;
+import java.util.List;
+
+import okhttp3.ResponseBody;
+import retrofit2.Call;
+import retrofit2.Callback;
+import retrofit2.Response;
+
 public class RequestsFragment extends Fragment {
 
-    // TODO: Rename parameter arguments, choose names that match
-    // the fragment initialization parameters, e.g. ARG_ITEM_NUMBER
-    private static final String ARG_PARAM1 = "param1";
-    private static final String ARG_PARAM2 = "param2";
+    private RecyclerView rvIncomingRequests;
+    private TextView tvNoRequests;
 
-    // TODO: Rename and change types of parameters
-    private String mParam1;
-    private String mParam2;
+    private CaregiverRequestsAdapter adapter;
+    private List<PatientRequestsResponse> requests;
+
+    private ApiService apiService;
 
     public RequestsFragment() {
-        // Required empty public constructor
-    }
-
-    /**
-     * Use this factory method to create a new instance of
-     * this fragment using the provided parameters.
-     *
-     * @param param1 Parameter 1.
-     * @param param2 Parameter 2.
-     * @return A new instance of fragment RequestsFragment.
-     */
-    // TODO: Rename and change types and number of parameters
-    public static RequestsFragment newInstance(String param1, String param2) {
-        RequestsFragment fragment = new RequestsFragment();
-        Bundle args = new Bundle();
-        args.putString(ARG_PARAM1, param1);
-        args.putString(ARG_PARAM2, param2);
-        fragment.setArguments(args);
-        return fragment;
+        // Required empty constructor
     }
 
     @Override
-    public void onCreate(Bundle savedInstanceState) {
-        super.onCreate(savedInstanceState);
-        if (getArguments() != null) {
-            mParam1 = getArguments().getString(ARG_PARAM1);
-            mParam2 = getArguments().getString(ARG_PARAM2);
+    public View onCreateView(
+            LayoutInflater inflater,
+            ViewGroup container,
+            Bundle savedInstanceState
+    ) {
+
+        View view = inflater.inflate(
+                R.layout.fragment_requests,
+                container,
+                false
+        );
+
+        rvIncomingRequests =
+                view.findViewById(R.id.rvIncomingRequests);
+
+        tvNoRequests =
+                view.findViewById(R.id.tvNoRequests);
+
+        rvIncomingRequests.setLayoutManager(
+                new LinearLayoutManager(requireContext())
+        );
+
+        requests = new ArrayList<>();
+
+        apiService = RetrofitClient.getApiService(requireContext());
+
+        fetchIncomingRequests();
+
+        return view;
+    }
+
+    private void fetchIncomingRequests() {
+
+        apiService.getIncomingRequests().enqueue(
+                new Callback<List<PatientRequestsResponse>>() {
+
+                    @Override
+                    public void onResponse(
+                            Call<List<PatientRequestsResponse>> call,
+                            Response<List<PatientRequestsResponse>> response
+                    ) {
+
+                        if (!isAdded()) return;
+
+                        if (response.isSuccessful()
+                                && response.body() != null) {
+
+                            requests.clear();
+                            requests.addAll(response.body());
+
+                            displayRequests();
+
+                        } else {
+
+                            Toast.makeText(
+                                    requireContext(),
+                                    "Failed to load requests: "
+                                            + response.code(),
+                                    Toast.LENGTH_LONG
+                            ).show();
+                        }
+                    }
+
+                    @Override
+                    public void onFailure(
+                            Call<List<PatientRequestsResponse>> call,
+                            Throwable t
+                    ) {
+
+                        if (!isAdded()) return;
+
+                        Toast.makeText(
+                                requireContext(),
+                                "Network error: " + t.getMessage(),
+                                Toast.LENGTH_LONG
+                        ).show();
+                    }
+                }
+        );
+    }
+
+    private void displayRequests() {
+
+        if (requests.isEmpty()) {
+
+            rvIncomingRequests.setVisibility(View.GONE);
+            tvNoRequests.setVisibility(View.VISIBLE);
+
+        } else {
+
+            tvNoRequests.setVisibility(View.GONE);
+            rvIncomingRequests.setVisibility(View.VISIBLE);
+
+            adapter = new CaregiverRequestsAdapter(
+                    requests,
+                    this::handleRequestAction
+            );
+
+            rvIncomingRequests.setAdapter(adapter);
         }
     }
 
-    @Override
-    public View onCreateView(LayoutInflater inflater, ViewGroup container,
-                             Bundle savedInstanceState) {
-        // Inflate the layout for this fragment
-        return inflater.inflate(R.layout.fragment_requests, container, false);
+    private void handleRequestAction(
+            PatientRequestsResponse request,
+            String action
+    ) {
+
+        CaregiverRequestAction requestAction =
+                new CaregiverRequestAction(action);
+
+        apiService.respondToRequest(
+                request.getRequestId(),
+                requestAction
+        ).enqueue(new Callback<ResponseBody>() {
+
+            @Override
+            public void onResponse(
+                    Call<ResponseBody> call,
+                    Response<ResponseBody> response
+            ) {
+
+                if (!isAdded()) return;
+
+                if (response.isSuccessful()) {
+
+                    String message;
+
+                    if ("ACCEPT".equals(action)) {
+                        message = "Caregiver request accepted";
+                    } else {
+                        message = "Caregiver request rejected";
+                    }
+
+                    Toast.makeText(
+                            requireContext(),
+                            message,
+                            Toast.LENGTH_SHORT
+                    ).show();
+
+                    removeRequest(request);
+
+                } else {
+
+                    Toast.makeText(
+                            requireContext(),
+                            "Action failed: HTTP "
+                                    + response.code(),
+                            Toast.LENGTH_LONG
+                    ).show();
+                }
+            }
+
+            @Override
+            public void onFailure(
+                    Call<ResponseBody> call,
+                    Throwable t
+            ) {
+
+                if (!isAdded()) return;
+
+                Toast.makeText(
+                        requireContext(),
+                        "Network error: " + t.getMessage(),
+                        Toast.LENGTH_LONG
+                ).show();
+            }
+        });
+    }
+
+    private void removeRequest(
+            PatientRequestsResponse request
+    ) {
+
+        int position = requests.indexOf(request);
+
+        if (position != -1) {
+
+            requests.remove(position);
+
+            if (adapter != null) {
+                adapter.notifyItemRemoved(position);
+            }
+        }
+
+        if (requests.isEmpty()) {
+
+            rvIncomingRequests.setVisibility(View.GONE);
+            tvNoRequests.setVisibility(View.VISIBLE);
+        }
     }
 }

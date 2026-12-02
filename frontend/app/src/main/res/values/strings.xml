@@ -8,4 +8,42 @@
     </string-array>
     <!-- TODO: Remove or change this placeholder text -->
     <string name="hello_blank_fragment">Hello blank fragment</string>
+
+    <!-- Memory Match (GAME_001) -->
+    <string name="memory_match_title">Memory Match</string>
+    <string name="memory_match_subtitle">Take your time and tap two cards to find a match.</string>
+    <string name="memory_match_pairs_format">Pairs: %1$d / %2$d</string>
+    <string name="memory_match_attempts_format">Attempts: %1$d</string>
+
+    <string name="memory_obj_tea">Tea</string>
+    <string name="memory_obj_brush">Brush</string>
+    <string name="memory_obj_mobile_phone">Mobile phone</string>
+    <string name="memory_obj_spoon">Spoon</string>
+    <string name="memory_obj_cat">Cat</string>
+    <string name="memory_obj_umbrella">Umbrella</string>
+
+    <string name="memory_card_face_down_cd">Hidden card %1$d, tap to reveal</string>
+    <string name="memory_card_face_up_cd">Revealed card: %1$s</string>
+    <string name="memory_card_matched_cd">Matched card: %1$s</string>
+
+    <string name="memory_exit_dialog_title">Exit Game?</string>
+    <string name="memory_exit_dialog_message">Are you sure you want to exit the game? Your progress will be lost.</string>
+    <string name="memory_exit_continue">Continue Playing</string>
+    <string name="memory_exit_confirm">Exit Game</string>
+
+    <string name="memory_results_message_perfect">Wonderful job! You matched all 6 pairs with no mistakes.</string>
+    <string name="memory_results_message_great">Great job! You found all 6 matching pairs.</string>
+    <string name="memory_results_message_encouraging">Well done! You completed all 6 matching pairs at your own pace.</string>
+
+    <string name="memory_results_score_label">Final Score</string>
+    <string name="memory_results_accuracy_label">Accuracy</string>
+    <string name="memory_results_attempts_label">Total Attempts</string>
+    <string name="memory_results_mistakes_label">Mistakes</string>
+    <string name="memory_results_duration_label">Duration</string>
+
+    <string name="memory_save_in_progress">Saving your progress…</string>
+    <string name="memory_save_success">Progress saved</string>
+    <string name="memory_save_failed">Could not save your results right now. Your results are preserved below.</string>
+    <string name="memory_save_retry">Retry</string>
+    <string name="memory_back_to_games">Back to Games</string>
 </resources>

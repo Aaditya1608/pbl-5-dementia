@@ -1,14 +1,47 @@
 <?xml version="1.0" encoding="utf-8"?>
-<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F5F7FA"
+    android:padding="20dp"
     tools:context=".dashboard.patient.fragments.GameHistoryFragment">
 
-    <!-- TODO: Update blank fragment layout -->
     <TextView
+        android:id="@+id/tvHistoryTitle"
         android:layout_width="match_parent"
-        android:layout_height="match_parent"
-        android:text="Game history fragment" />
+        android:layout_height="wrap_content"
+        android:text="Game History"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:textColor="#243F5F"
+        android:layout_marginBottom="16dp"/>
 
-</FrameLayout>
+    <Spinner
+        android:id="@+id/spinnerGameFilter"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:layout_marginBottom="16dp"/>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvGameHistory"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:visibility="gone"
+        tools:listitem="@layout/item_game_history"/>
+
+    <TextView
+        android:id="@+id/tvNoGames"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:gravity="center"
+        android:text="No games played yet"
+        android:textColor="#6B7280"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:visibility="visible"/>
+
+</LinearLayout>

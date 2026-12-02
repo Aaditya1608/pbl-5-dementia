@@ -7,8 +7,63 @@
 
     <!-- TODO: Update blank fragment layout -->
     <TextView
-        android:layout_width="match_parent"
-        android:layout_height="match_parent"
-        android:text="Profile Fragment" />
+        android:layout_width="340dp"
+        android:layout_height="45dp"
+        android:layout_marginLeft="20dp"
+        android:layout_marginTop="100dp"
+        android:text="Patient Profile"
+        android:textAlignment="center"
+        android:textSize="34sp"/>
+
+    <TextView
+        android:layout_width="130dp"
+        android:layout_height="45dp"
+        android:layout_marginLeft="20dp"
+        android:layout_marginTop="200dp"
+        android:text="Full Name - "
+        android:textSize="20sp" />
+
+    <TextView
+        android:layout_width="130dp"
+        android:layout_height="45dp"
+        android:layout_marginLeft="20dp"
+        android:layout_marginTop="280dp"
+        android:text="Email -"
+        android:textSize="20sp" />
+
+    <TextView
+        android:id="@+id/ppEmail"
+        android:layout_width="150dp"
+        android:layout_height="45dp"
+        android:layout_marginLeft="200dp"
+        android:layout_marginTop="280dp"
+        android:text=""
+        android:textSize="20sp" />
+
+    <TextView
+        android:id="@+id/ppFullName"
+        android:layout_width="150dp"
+        android:layout_height="45dp"
+        android:layout_marginLeft="200dp"
+        android:layout_marginTop="200dp"
+        android:text=""
+        android:textSize="20sp" />
+
+    <TextView
+        android:layout_width="130dp"
+        android:layout_height="45dp"
+        android:layout_marginLeft="20dp"
+        android:layout_marginTop="360dp"
+        android:text="Date of Birth -"
+        android:textSize="20sp" />
+
+    <TextView
+        android:id="@+id/ppDob"
+        android:layout_width="150dp"
+        android:layout_height="45dp"
+        android:layout_marginLeft="200dp"
+        android:layout_marginTop="360dp"
+        android:text=""
+        android:textSize="20sp" />
 
 </FrameLayout>

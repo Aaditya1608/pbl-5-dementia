@@ -1,5 +1,6 @@
 package com.example.cameraapp.dashboard.patient;
 
+import android.content.Intent;
 import android.os.Bundle;
 
 import androidx.activity.EdgeToEdge;
@@ -14,6 +15,9 @@ import com.example.cameraapp.dashboard.patient.fragments.RequestsFragment;
 import com.google.android.material.bottomnavigation.BottomNavigationView;
 
 public class PatientDashboardActivity extends AppCompatActivity {
+
+    public static final String EXTRA_SELECTED_TAB = "extra_selected_tab";
+
     BottomNavigationView bottomNavigation;
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -24,37 +28,57 @@ public class PatientDashboardActivity extends AppCompatActivity {
         bottomNavigation = findViewById(R.id.bottom_navigation);
 
         if(savedInstanceState == null){
-            bottomNavigation.setSelectedItemId(R.id.nav_games);
-            loadFragment(new GamesFragment());
+            int initialTab = getIntent().getIntExtra(EXTRA_SELECTED_TAB, R.id.nav_games);
+            bottomNavigation.setSelectedItemId(initialTab);
+            loadFragmentForTab(initialTab);
         }
         bottomNavigation.setOnItemSelectedListener(item -> {
-
-            Fragment fragment = null;
-
-            int id = item.getItemId();
-
-            if (id == R.id.nav_profile) {
-                fragment = new ProfileFragment();
-            }
-            else if (id == R.id.nav_games) {
-                fragment = new GamesFragment();
-            }
-            else if (id == R.id.nav_requests) {
-                fragment = new RequestsFragment();
-            }
-            else if (id == R.id.nav_history) {
-                fragment = new GameHistoryFragment();
-            }
-
+            Fragment fragment = fragmentForTab(item.getItemId());
             if (fragment != null) {
                 loadFragment(fragment);
                 return true;
             }
-
             return false;
         });
 
     }
+
+    @Override
+    protected void onNewIntent(Intent intent) {
+        super.onNewIntent(intent);
+        setIntent(intent);
+        if (intent != null && intent.hasExtra(EXTRA_SELECTED_TAB) && bottomNavigation != null) {
+            int tabId = intent.getIntExtra(EXTRA_SELECTED_TAB, R.id.nav_games);
+            if (bottomNavigation.getSelectedItemId() != tabId) {
+                bottomNavigation.setSelectedItemId(tabId);
+            } else {
+                loadFragmentForTab(tabId);
+            }
+        }
+    }
+
+    private Fragment fragmentForTab(int id) {
+        if (id == R.id.nav_profile) {
+            return new ProfileFragment();
+        } else if (id == R.id.nav_games) {
+            return new GamesFragment();
+        } else if (id == R.id.nav_requests) {
+            return new RequestsFragment();
+        } else if (id == R.id.nav_history) {
+            return new GameHistoryFragment();
+        }
+        return null;
+    }
+
+    private void loadFragmentForTab(int id) {
+        Fragment fragment = fragmentForTab(id);
+        if (fragment != null) {
+            loadFragment(fragment);
+        } else {
+            loadFragment(new GamesFragment());
+        }
+    }
+
     private void loadFragment(Fragment fragment) {
 
         getSupportFragmentManager()

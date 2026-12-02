@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+
+    <!-- Saucer -->
+    <path
+        android:pathData="M18,86 C18,95 92,95 92,86 C92,81 80,79 55,79 C30,79 18,81 18,86 Z"
+        android:fillColor="#CDE3EE"
+        android:strokeColor="#3A2D32"
+        android:strokeWidth="3.2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Cup handle -->
+    <path
+        android:pathData="M82,53 C97,52 100,72 81,74"
+        android:fillColor="#00000000"
+        android:strokeColor="#3A2D32"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M82,57 C91,57 93,69 81,70"
+        android:fillColor="#00000000"
+        android:strokeColor="#F7D9C4"
+        android:strokeWidth="2.4"
+        android:strokeLineCap="round" />
+
+    <!-- Teacup body -->
+    <path
+        android:pathData="M27,48 C27,76 37,83 55,83 C73,83 83,76 83,48 Z"
+        android:fillColor="#F7D9C4"
+        android:strokeColor="#3A2D32"
+        android:strokeWidth="3.2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Cup top opening -->
+    <path
+        android:pathData="M27,48 C27,41 83,41 83,48 C83,55 27,55 27,48 Z"
+        android:fillColor="#FFF4EA"
+        android:strokeColor="#3A2D32"
+        android:strokeWidth="3.2"
+        android:strokeLineJoin="round" />
+
+    <!-- Warm tea inside -->
+    <path
+        android:pathData="M32,49 C34,45 76,45 78,49 C75,53 35,53 32,49 Z"
+        android:fillColor="#D99B78" />
+
+    <!-- Subtle cup highlight -->
+    <path
+        android:pathData="M35,59 C36,68 40,74 46,77"
+        android:fillColor="#00000000"
+        android:strokeColor="#FFF7F0"
+        android:strokeWidth="2.8"
+        android:strokeLineCap="round" />
+
+    <!-- Gentle rising steam -->
+    <path
+        android:pathData="M45,35 C41,29 48,24 44,17"
+        android:fillColor="#00000000"
+        android:strokeColor="#89A8B8"
+        android:strokeWidth="2.8"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M61,34 C57,28 65,22 60,15"
+        android:fillColor="#00000000"
+        android:strokeColor="#89A8B8"
+        android:strokeWidth="2.8"
+        android:strokeLineCap="round" />
+</vector>

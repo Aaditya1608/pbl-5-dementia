@@ -1,10 +1,21 @@
 package com.example.cameraapp.network;
+import com.example.cameraapp.network.gameprogress.GameProgressResponse;
+import com.example.cameraapp.network.games.GameRequest;
+import com.example.cameraapp.network.games.GameResponse;
 import com.example.cameraapp.network.profile.PatientProfileResponse;
+import com.example.cameraapp.network.requests.CaregiverRequestAction;
+import com.example.cameraapp.network.requests.PatientRequestsResponse;
 
+import java.util.List;
+
+import okhttp3.ResponseBody;
 import retrofit2.Call;
 import retrofit2.http.Body;
 import retrofit2.http.GET;
+import retrofit2.http.PATCH;
 import retrofit2.http.POST;
+import retrofit2.http.Path;
+import retrofit2.http.Query;
 
 public interface ApiService {
     @POST("api/v1/auth/patient/register")
@@ -22,6 +33,30 @@ public interface ApiService {
             @Body LoginRequest request
     );
 
-    @GET("/api/v1/auth/me")
+    @GET("/api/v1/auth/patient/me")
     Call<PatientProfileResponse> getPatientDetails();
+
+    @GET("/api/v1/caregiver-requests/incoming")
+    Call<List<PatientRequestsResponse>> getIncomingRequests();
+
+    @PATCH("/api/v1/caregiver-requests/{request_id}")
+    Call<ResponseBody> respondToRequest(
+            @Path("request_id") String requestId,
+            @Body CaregiverRequestAction action
+    );
+
+    @GET("/api/v1/game-progress/")
+    Call<List<GameProgressResponse>> getAllGameProgress(
+            @Query("game_id") String gameId
+    );
+
+    @GET("/api/v1/game-progress/{session_id}")
+    Call<GameProgressResponse> getGameProgressDetails(
+            @Path("session_id") String sessionId
+    );
+
+    @POST("/api/v1/game-progress/")
+    Call<GameResponse> postGameProgress(
+            @Body GameRequest request
+    );
 }

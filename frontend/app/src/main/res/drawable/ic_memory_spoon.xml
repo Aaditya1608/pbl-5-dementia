@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+
+    <!-- Diagonal everyday spoon -->
+    <group
+        android:pivotX="60"
+        android:pivotY="60"
+        android:rotation="38">
+
+        <!-- Spoon handle -->
+        <path
+            android:pathData="M56.5,52 L55,99 C55,103 57.2,106 60,106 C62.8,106 65,103 65,99 L63.5,52 Z"
+            android:fillColor="#D3E1EC"
+            android:strokeColor="#3A2D32"
+            android:strokeWidth="3.2"
+            android:strokeLineJoin="round" />
+
+        <!-- Spoon bowl -->
+        <path
+            android:pathData="M44,33 C44,18 51,12 60,12 C69,12 76,18 76,33 C76,47 68,54 60,54 C52,54 44,47 44,33 Z"
+            android:fillColor="#E3EEF6"
+            android:strokeColor="#3A2D32"
+            android:strokeWidth="3.2"
+            android:strokeLineJoin="round" />
+
+        <!-- Soft inner bowl shading -->
+        <path
+            android:pathData="M49,33 C49,23 54,18 60,18 C66,18 71,23 71,33 C71,42 66,48 60,48 C54,48 49,42 49,33 Z"
+            android:fillColor="#C5D9E8" />
+
+        <!-- Highlight curve on bowl -->
+        <path
+            android:pathData="M53,24 C51,28 51,35 54,40"
+            android:fillColor="#00000000"
+            android:strokeColor="#FFFFFF"
+            android:strokeWidth="2.6"
+            android:strokeLineCap="round" />
+    </group>
+</vector>

@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+
+    <!-- Diagonal paddle hairbrush -->
+    <group
+        android:pivotX="60"
+        android:pivotY="60"
+        android:rotation="-38">
+
+        <!-- Handle -->
+        <path
+            android:pathData="M53,66 L51,98 C51,103 55,106 60,106 C65,106 69,103 69,98 L67,66 Z"
+            android:fillColor="#B8D8BA"
+            android:strokeColor="#3A2D32"
+            android:strokeWidth="3.2"
+            android:strokeLineJoin="round" />
+
+        <!-- Handle hanging hole -->
+        <path
+            android:pathData="M60,94 A3,3 0 1,1 59.99,94 Z"
+            android:fillColor="#FFFDF9"
+            android:strokeColor="#3A2D32"
+            android:strokeWidth="2.2" />
+
+        <!-- Outer oval brush head -->
+        <path
+            android:pathData="M34,42 C34,20 45,12 60,12 C75,12 86,20 86,42 C86,61 75,70 60,70 C45,70 34,61 34,42 Z"
+            android:fillColor="#B8D8BA"
+            android:strokeColor="#3A2D32"
+            android:strokeWidth="3.2"
+            android:strokeLineJoin="round" />
+
+        <!-- Soft inner bristle cushion -->
+        <path
+            android:pathData="M41,41 C41,24 49,18 60,18 C71,18 79,24 79,41 C79,56 71,63 60,63 C49,63 41,56 41,41 Z"
+            android:fillColor="#F5E6D3"
+            android:strokeColor="#3A2D32"
+            android:strokeWidth="2.4"
+            android:strokeLineJoin="round" />
+
+        <!-- Bristle pins (clean neat grid) -->
+        <path
+            android:pathData="M52,27 A2,2 0 1,1 51.99,27 Z M60,25 A2,2 0 1,1 59.99,25 Z M68,27 A2,2 0 1,1 67.99,27 Z
+                              M48,36 A2,2 0 1,1 47.99,36 Z M56,35 A2,2 0 1,1 55.99,35 Z M64,35 A2,2 0 1,1 63.99,35 Z M72,36 A2,2 0 1,1 71.99,36 Z
+                              M48,46 A2,2 0 1,1 47.99,46 Z M56,45 A2,2 0 1,1 55.99,45 Z M64,45 A2,2 0 1,1 63.99,45 Z M72,46 A2,2 0 1,1 71.99,46 Z
+                              M52,55 A2,2 0 1,1 51.99,55 Z M60,55 A2,2 0 1,1 59.99,55 Z M68,55 A2,2 0 1,1 67.99,55 Z"
+            android:fillColor="#3A2D32" />
+    </group>
+</vector>

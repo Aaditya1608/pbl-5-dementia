@@ -2,4 +2,22 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+
+    <!-- Memory Match calm pastel palette -->
+    <color name="memory_game_background">#F4F7FA</color>
+    <color name="memory_card_back_bg">#BFD8E6</color>
+    <color name="memory_card_back_stroke">#557A8E</color>
+    <color name="memory_card_front_bg">#FFFDF9</color>
+    <color name="memory_card_front_stroke">#243F5F</color>
+    <color name="memory_card_matched_bg">#E3F2E6</color>
+    <color name="memory_card_matched_stroke">#4E8B63</color>
+    <color name="memory_text_primary">#243F5F</color>
+    <color name="memory_text_secondary">#4B5563</color>
+    <color name="memory_surface_card">#FFFFFF</color>
+    <color name="memory_divider">#DCE3EA</color>
+    <color name="memory_status_saving_bg">#E8F2F9</color>
+    <color name="memory_status_saved_bg">#E3F2E6</color>
+    <color name="memory_status_saved_text">#235A37</color>
+    <color name="memory_status_error_bg">#FDECEC</color>
+    <color name="memory_status_error_text">#9B2C2C</color>
 </resources>

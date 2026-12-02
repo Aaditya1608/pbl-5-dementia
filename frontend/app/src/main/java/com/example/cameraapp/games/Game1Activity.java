@@ -1,16 +1,20 @@
 package com.example.cameraapp.games;
 
+import android.content.Intent;
 import android.os.Bundle;
+import android.os.SystemClock;
+import android.widget.Button;
 
 import androidx.activity.EdgeToEdge;
 import androidx.appcompat.app.AppCompatActivity;
-import androidx.core.graphics.Insets;
-import androidx.core.view.ViewCompat;
-import androidx.core.view.WindowInsetsCompat;
 
 import com.example.cameraapp.R;
+import com.example.cameraapp.dashboard.patient.games.memorymatch.MemoryMatchGameActivity;
 
 public class Game1Activity extends AppCompatActivity {
+
+    private static final long CLICK_DEBOUNCE_MS = 500L;
+    private long lastPlayClickMs = 0L;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -18,5 +22,15 @@ public class Game1Activity extends AppCompatActivity {
         EdgeToEdge.enable(this);
         setContentView(R.layout.activity_game1);
 
+        Button playButton = findViewById(R.id.play1);
+        playButton.setOnClickListener(v -> {
+            long now = SystemClock.elapsedRealtime();
+            if (now - lastPlayClickMs < CLICK_DEBOUNCE_MS) {
+                return;
+            }
+            lastPlayClickMs = now;
+            Intent intent = new Intent(Game1Activity.this, MemoryMatchGameActivity.class);
+            startActivity(intent);
+        });
     }
 }
