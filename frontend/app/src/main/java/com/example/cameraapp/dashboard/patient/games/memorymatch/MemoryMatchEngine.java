@@ -15,7 +15,7 @@ public class MemoryMatchEngine {
     public static final int TOTAL_PAIRS = 6;
     public static final int TOTAL_CARDS = TOTAL_PAIRS * 2;
     public static final int INITIAL_SCORE = 100;
-    public static final int MISTAKE_PENALTY = 10;
+    public static final int MISTAKE_PENALTY = 5;
 
     public enum TapOutcome {
         IGNORED,

@@ -34,10 +34,6 @@ import java.util.ArrayList;
 import java.util.Date;
 import java.util.List;
 
-/**
- * Gameplay screen for Memory Match (GAME_001).
- * Presents a 3x4 grid of 12 cards (6 everyday object pairs) with gentle flip animations.
- */
 public class MemoryMatchGameActivity extends AppCompatActivity {
 
     private static final int GRID_COLUMNS = 3;
