@@ -46,4 +46,51 @@
     <string name="memory_save_failed">Could not save your results right now. Your results are preserved below.</string>
     <string name="memory_save_retry">Retry</string>
     <string name="memory_back_to_games">Back to Games</string>
+
+    <!-- Sequence Memory (GAME_002) -->
+    <string name="sequence_memory_title">Sequence Memory</string>
+    <string name="sequence_game2_desc">Watch the colors light up and repeat the sequence in the same order.</string>
+    <string name="sequence_game2_instructions">1. Watch the colors light up in sequence.\n2. Remember the order in which the colors appear.\n3. Once the sequence finishes, tap the colors in the same order.\n4. Each round introduces a sequence that you must remember.\n5. The sequences gradually become longer.\n6. You can try up to three times in each round.</string>
+
+    <string name="sequence_round_format">Round %1$d / %2$d</string>
+    <string name="sequence_length_format">%1$d Colors</string>
+    <string name="sequence_status_watch">Watch the colors carefully!</string>
+    <string name="sequence_status_your_turn">Your turn!</string>
+    <string name="sequence_status_retry">Let\'s try again!</string>
+    <string name="sequence_status_round_complete">Well done! Next round…</string>
+    <string name="sequence_status_completed">Excellent work! You completed all 12 rounds!</string>
+    <string name="sequence_status_ended">Good effort! You can try again anytime.</string>
+
+    <string name="sequence_color_red">Red</string>
+    <string name="sequence_color_green">Green</string>
+    <string name="sequence_color_blue">Blue</string>
+    <string name="sequence_color_yellow">Yellow</string>
+    <string name="sequence_cd_red">Red color button</string>
+    <string name="sequence_cd_green">Green color button</string>
+    <string name="sequence_cd_blue">Blue color button</string>
+    <string name="sequence_cd_yellow">Yellow color button</string>
+
+    <string name="sequence_exit_dialog_title">Exit Sequence Memory?</string>
+    <string name="sequence_exit_dialog_message">Are you sure you want to exit the game? Your progress will be lost.</string>
+    <string name="sequence_exit_continue">Continue Playing</string>
+    <string name="sequence_exit_confirm">Exit Game</string>
+
+    <string name="sequence_results_status_completed">Completed All 12 Rounds</string>
+    <string name="sequence_results_status_ended">Session Ended Early</string>
+    <string name="sequence_results_message_completed">Excellent work! You completed all 12 rounds!</string>
+    <string name="sequence_results_message_ended">Good effort! You can try again anytime.</string>
+    <string name="sequence_results_score_label">Final Score</string>
+    <string name="sequence_results_score_out_of_format">%1$d / 100</string>
+    <string name="sequence_results_rounds_label">Rounds Completed</string>
+    <string name="sequence_results_rounds_format">%1$d / %2$d</string>
+    <string name="sequence_results_accuracy_label">Accuracy</string>
+    <string name="sequence_results_attempts_label">Total Attempts</string>
+    <string name="sequence_results_mistakes_label">Mistakes</string>
+    <string name="sequence_results_duration_label">Duration</string>
+
+    <string name="sequence_save_in_progress">Saving your progress…</string>
+    <string name="sequence_save_success">Progress saved successfully!</string>
+    <string name="sequence_save_failed">Unable to save your progress. Please try again.</string>
+    <string name="sequence_save_retry">Retry</string>
+    <string name="sequence_back_to_games">Back to Games</string>
 </resources>

@@ -20,4 +20,22 @@
     <color name="memory_status_saved_text">#235A37</color>
     <color name="memory_status_error_bg">#FDECEC</color>
     <color name="memory_status_error_text">#9B2C2C</color>
+
+    <!-- Sequence Memory (GAME_002) colors -->
+    <color name="sequence_red_base">#D94747</color>
+    <color name="sequence_red_highlight">#FF7878</color>
+    <color name="sequence_green_base">#269B63</color>
+    <color name="sequence_green_highlight">#4EDB96</color>
+    <color name="sequence_blue_base">#347CCB</color>
+    <color name="sequence_blue_highlight">#6EB5FF</color>
+    <color name="sequence_yellow_base">#E5B638</color>
+    <color name="sequence_yellow_highlight">#FFE473</color>
+    <color name="sequence_yellow_text">#2B2100</color>
+    <color name="sequence_button_normal_stroke">#33243F5F</color>
+    <color name="sequence_status_watch_bg">#E8F2F9</color>
+    <color name="sequence_status_turn_bg">#E3F2E6</color>
+    <color name="sequence_status_turn_text">#1E5631</color>
+    <color name="sequence_status_retry_bg">#FEF4DC</color>
+    <color name="sequence_status_retry_text">#7A4F01</color>
+    <color name="sequence_status_ended_bg">#E9EEF4</color>
 </resources>

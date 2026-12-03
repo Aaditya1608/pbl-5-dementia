@@ -66,6 +66,12 @@
             android:exported="false"
             android:windowSoftInputMode="adjustResize" />
         <activity
+            android:name=".dashboard.patient.games.sequencememory.SequenceMemoryGameActivity"
+            android:exported="false" />
+        <activity
+            android:name=".dashboard.patient.games.sequencememory.SequenceMemoryResultsActivity"
+            android:exported="false" />
+        <activity
             android:name=".games.Game3Activity"
             android:exported="false"
             android:windowSoftInputMode="adjustResize" />
