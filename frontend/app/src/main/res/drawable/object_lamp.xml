@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Table lamp -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <path android:fillColor="#F5F0E8" android:pathData="M200,200 L0,200 L0,0 L200,0 Z"/>
+    <!-- Lamp shade -->
+    <path android:fillColor="#F5D76E" android:strokeColor="#C8A020" android:strokeWidth="2.5"
+        android:pathData="M65,80 L135,80 L150,30 Q100,20 50,30 Z"/>
+    <!-- Shade rim bottom -->
+    <path android:fillColor="@android:color/transparent" android:strokeColor="#C8A020" android:strokeWidth="2.5"
+        android:pathData="M65,80 Q100,86 135,80"/>
+    <!-- Shade rim top -->
+    <path android:fillColor="@android:color/transparent" android:strokeColor="#C8A020" android:strokeWidth="2"
+        android:pathData="M52,30 Q100,22 148,30"/>
+    <!-- Bulb glow -->
+    <path android:fillColor="#FFFAAA" android:strokeColor="#F5D76E" android:strokeWidth="1"
+        android:pathData="M97,78 A5,5 0 1,1 96.9,78 Z"/>
+    <!-- Stem -->
+    <path android:fillColor="#888888" android:strokeColor="#555555" android:strokeWidth="3"
+        android:pathData="M97,80 L97,150 L103,150 L103,80 Z"/>
+    <!-- Base -->
+    <path android:fillColor="#AAAAAA" android:strokeColor="#555555" android:strokeWidth="2.5"
+        android:pathData="M65,150 Q100,160 135,150 L135,165 Q100,172 65,165 Z"/>
+    <!-- Light rays (subtle) -->
+    <path android:fillColor="@android:color/transparent" android:strokeColor="#FFFFAA" android:strokeWidth="1.5"
+        android:pathData="M100,78 L70,95 M100,78 L130,95 M100,78 L100,100"/>
+</vector>

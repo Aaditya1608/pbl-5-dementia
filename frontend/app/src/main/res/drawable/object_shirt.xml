@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Shirt (front view) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <path android:fillColor="#F5F0E8" android:pathData="M200,200 L0,200 L0,0 L200,0 Z"/>
+    <!-- Shirt body -->
+    <path android:fillColor="#4A90D9" android:strokeColor="#2255AA" android:strokeWidth="2.5"
+        android:pathData="M50,65 L50,170 L150,170 L150,65 L130,55 L120,80 L100,70 L80,80 L70,55 Z"/>
+    <!-- Left sleeve -->
+    <path android:fillColor="#4A90D9" android:strokeColor="#2255AA" android:strokeWidth="2.5"
+        android:pathData="M50,65 L20,85 L25,110 L55,90 Z"/>
+    <!-- Right sleeve -->
+    <path android:fillColor="#4A90D9" android:strokeColor="#2255AA" android:strokeWidth="2.5"
+        android:pathData="M150,65 L180,85 L175,110 L145,90 Z"/>
+    <!-- Collar -->
+    <path android:fillColor="#3070BB" android:strokeColor="#2255AA" android:strokeWidth="2"
+        android:pathData="M80,65 Q100,55 120,65 L110,80 Q100,72 90,80 Z"/>
+    <!-- Button placket -->
+    <path android:fillColor="@android:color/transparent" android:strokeColor="#2255AA" android:strokeWidth="1.5"
+        android:pathData="M100,80 L100,170"/>
+    <!-- Buttons -->
+    <path android:fillColor="#FFFFFF" android:strokeColor="@android:color/transparent"
+        android:pathData="M97,95 A3,3 0 1,1 96.9,95 Z"/>
+    <path android:fillColor="#FFFFFF" android:strokeColor="@android:color/transparent"
+        android:pathData="M97,115 A3,3 0 1,1 96.9,115 Z"/>
+    <path android:fillColor="#FFFFFF" android:strokeColor="@android:color/transparent"
+        android:pathData="M97,135 A3,3 0 1,1 96.9,135 Z"/>
+</vector>

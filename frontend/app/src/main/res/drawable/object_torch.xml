@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Torch / flashlight -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <path android:fillColor="#F5F0E8" android:pathData="M200,200 L0,200 L0,0 L200,0 Z"/>
+    <!-- Light beam (cone) -->
+    <path android:fillColor="#FFFFCC" android:strokeColor="@android:color/transparent"
+        android:pathData="M75,55 L60,20 L140,20 L125,55 Z"/>
+    <!-- Torch head (wider) -->
+    <path android:fillColor="#888888" android:strokeColor="#444444" android:strokeWidth="2.5"
+        android:pathData="M70,55 L130,55 L125,85 L75,85 Z"/>
+    <!-- Lens -->
+    <path android:fillColor="#D0EAF8" android:strokeColor="#888888" android:strokeWidth="2"
+        android:pathData="M75,58 L125,58 L122,80 L78,80 Z"/>
+    <!-- Lens reflection -->
+    <path android:fillColor="#FFFFFF" android:strokeColor="@android:color/transparent"
+        android:pathData="M80,62 Q88,58 95,63 Q88,68 80,62 Z"/>
+    <!-- Neck / body taper -->
+    <path android:fillColor="#777777" android:strokeColor="#444444" android:strokeWidth="2"
+        android:pathData="M75,85 L80,100 L120,100 L125,85 Z"/>
+    <!-- Handle body -->
+    <path android:fillColor="#888888" android:strokeColor="#444444" android:strokeWidth="2.5"
+        android:pathData="M80,100 L80,175 Q100,180 120,175 L120,100 Z"/>
+    <!-- Handle grip bands -->
+    <path android:fillColor="#666666" android:strokeColor="#444444" android:strokeWidth="2"
+        android:pathData="M80,118 L120,118 L120,125 L80,125 Z"/>
+    <path android:fillColor="#666666" android:strokeColor="#444444" android:strokeWidth="2"
+        android:pathData="M80,135 L120,135 L120,142 L80,142 Z"/>
+    <path android:fillColor="#666666" android:strokeColor="#444444" android:strokeWidth="2"
+        android:pathData="M80,152 L120,152 L120,159 L80,159 Z"/>
+    <!-- End cap -->
+    <path android:fillColor="#666666" android:strokeColor="#444444" android:strokeWidth="2"
+        android:pathData="M80,172 Q100,178 120,172 L120,180 Q100,185 80,180 Z"/>
+</vector>

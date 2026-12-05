@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Keys (key ring with two keys) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <path android:fillColor="#F5F0E8" android:pathData="M200,200 L0,200 L0,0 L200,0 Z"/>
+    <!-- Key ring -->
+    <path android:fillColor="@android:color/transparent" android:strokeColor="#C8A060" android:strokeWidth="5"
+        android:pathData="M100,55 A20,20 0 1,1 99.9,55 Z"/>
+    <!-- First key shaft -->
+    <path android:fillColor="#C8A060" android:strokeColor="#8B6020" android:strokeWidth="3"
+        android:pathData="M108,68 L150,145"/>
+    <!-- First key bow (head ring) -->
+    <path android:fillColor="@android:color/transparent" android:strokeColor="#8B6020" android:strokeWidth="3"
+        android:pathData="M148,143 A10,10 0 1,1 147.9,143 Z"/>
+    <!-- First key teeth -->
+    <path android:fillColor="@android:color/transparent" android:strokeColor="#8B6020" android:strokeWidth="2.5"
+        android:pathData="M120,88 L125,80"/>
+    <path android:fillColor="@android:color/transparent" android:strokeColor="#8B6020" android:strokeWidth="2.5"
+        android:pathData="M130,105 L136,98"/>
+    <path android:fillColor="@android:color/transparent" android:strokeColor="#8B6020" android:strokeWidth="2.5"
+        android:pathData="M140,122 L146,115"/>
+    <!-- Second key shaft -->
+    <path android:fillColor="#AAAAAA" android:strokeColor="#666666" android:strokeWidth="3"
+        android:pathData="M92,68 L50,145"/>
+    <!-- Second key bow -->
+    <path android:fillColor="@android:color/transparent" android:strokeColor="#666666" android:strokeWidth="3"
+        android:pathData="M52,143 A10,10 0 1,1 51.9,143 Z"/>
+    <!-- Second key teeth -->
+    <path android:fillColor="@android:color/transparent" android:strokeColor="#666666" android:strokeWidth="2.5"
+        android:pathData="M80,88 L75,80"/>
+    <path android:fillColor="@android:color/transparent" android:strokeColor="#666666" android:strokeWidth="2.5"
+        android:pathData="M70,105 L64,98"/>
+</vector>

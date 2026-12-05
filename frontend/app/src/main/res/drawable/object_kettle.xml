@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Kettle -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <path android:fillColor="#F5F0E8" android:pathData="M200,200 L0,200 L0,0 L200,0 Z"/>
+    <!-- Body -->
+    <path android:fillColor="#E8E0D0" android:strokeColor="#444444" android:strokeWidth="4"
+        android:pathData="M50,80 Q50,160 100,160 Q150,160 150,80 Q150,55 100,55 Q50,55 50,80 Z"/>
+    <!-- Spout -->
+    <path android:fillColor="@android:color/transparent" android:strokeColor="#444444" android:strokeWidth="4"
+        android:pathData="M50,90 Q20,80 20,65 Q20,55 35,55"/>
+    <!-- Handle -->
+    <path android:fillColor="@android:color/transparent" android:strokeColor="#333333" android:strokeWidth="5"
+        android:pathData="M150,80 Q185,80 185,110 Q185,140 150,135"/>
+    <!-- Lid -->
+    <path android:fillColor="#D0C8B8" android:strokeColor="#444444" android:strokeWidth="3"
+        android:pathData="M75,55 L125,55 Q125,42 100,40 Q75,42 75,55 Z"/>
+    <!-- Lid knob -->
+    <path android:fillColor="#888888" android:strokeColor="#444444" android:strokeWidth="2"
+        android:pathData="M95,40 Q100,35 105,40 L105,45 L95,45 Z"/>
+</vector>

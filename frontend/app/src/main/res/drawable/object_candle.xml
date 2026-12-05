@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Candle -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <path android:fillColor="#F5F0E8" android:pathData="M200,200 L0,200 L0,0 L200,0 Z"/>
+    <!-- Flame glow (outer) -->
+    <path android:fillColor="#FFEEAA" android:strokeColor="@android:color/transparent"
+        android:pathData="M100,55 Q115,45 115,30 Q115,10 100,8 Q85,10 85,30 Q85,45 100,55 Z"/>
+    <!-- Flame (inner) -->
+    <path android:fillColor="#FF8C00" android:strokeColor="@android:color/transparent"
+        android:pathData="M100,52 Q108,44 108,33 Q108,20 100,18 Q92,20 92,33 Q92,44 100,52 Z"/>
+    <!-- Flame core -->
+    <path android:fillColor="#FFFF88" android:strokeColor="@android:color/transparent"
+        android:pathData="M100,50 Q104,44 104,37 Q104,28 100,26 Q96,28 96,37 Q96,44 100,50 Z"/>
+    <!-- Wick -->
+    <path android:fillColor="@android:color/transparent" android:strokeColor="#333333" android:strokeWidth="2"
+        android:pathData="M100,55 L100,65"/>
+    <!-- Candle body -->
+    <path android:fillColor="#FFFDE8" android:strokeColor="#DDD5A0" android:strokeWidth="2.5"
+        android:pathData="M80,65 L80,170 Q100,175 120,170 L120,65 Z"/>
+    <!-- Wax drip -->
+    <path android:fillColor="#FFFDE8" android:strokeColor="#DDD5A0" android:strokeWidth="1.5"
+        android:pathData="M80,65 Q100,70 120,65"/>
+    <!-- Candle texture lines -->
+    <path android:fillColor="@android:color/transparent" android:strokeColor="#EEEAD0" android:strokeWidth="1"
+        android:pathData="M82,100 L118,100 M82,120 L118,120 M82,140 L118,140 M82,160 L118,160"/>
+</vector>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Envelope -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <path android:fillColor="#F5F0E8" android:pathData="M200,200 L0,200 L0,0 L200,0 Z"/>
+    <!-- Envelope body -->
+    <path android:fillColor="#FFFFFF" android:strokeColor="#888888" android:strokeWidth="2.5"
+        android:pathData="M20,60 L180,60 L180,155 L20,155 Z"/>
+    <!-- Bottom fold left -->
+    <path android:fillColor="#EEEEEE" android:strokeColor="#888888" android:strokeWidth="1.5"
+        android:pathData="M20,155 L100,110 L180,155"/>
+    <!-- Bottom fold right -->
+    <path android:fillColor="#E8E8E8" android:strokeColor="#888888" android:strokeWidth="1.5"
+        android:pathData="M20,60 L100,110 M180,60 L100,110"/>
+    <!-- Flap (open/closed) -->
+    <path android:fillColor="#F0F0F0" android:strokeColor="#888888" android:strokeWidth="2"
+        android:pathData="M20,60 Q100,50 180,60 L100,105 Z"/>
+    <!-- Stamp area -->
+    <path android:fillColor="@android:color/transparent" android:strokeColor="#CCAAAA" android:strokeWidth="2"
+        android:pathData="M148,68 L172,68 L172,90 L148,90 Z"/>
+    <!-- Stamp design -->
+    <path android:fillColor="#CC2222" android:strokeColor="@android:color/transparent"
+        android:pathData="M150,70 L170,70 L170,88 L150,88 Z"/>
+    <path android:fillColor="#FFFFFF" android:strokeColor="@android:color/transparent"
+        android:pathData="M153,73 L167,73 L167,85 L153,85 Z"/>
+</vector>

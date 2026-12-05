@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Glass -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <path android:fillColor="#F5F0E8" android:pathData="M200,200 L0,200 L0,0 L200,0 Z"/>
+    <!-- Glass body (tapered) -->
+    <path android:fillColor="#D0EAF8" android:strokeColor="#555555" android:strokeWidth="3"
+        android:pathData="M65,40 L75,165 L125,165 L135,40 Z"/>
+    <!-- Rim highlight -->
+    <path android:fillColor="@android:color/transparent" android:strokeColor="#AAAAAA" android:strokeWidth="2"
+        android:pathData="M67,55 L133,55"/>
+    <!-- Base -->
+    <path android:fillColor="@android:color/transparent" android:strokeColor="#555555" android:strokeWidth="3"
+        android:pathData="M75,165 Q100,172 125,165"/>
+</vector>

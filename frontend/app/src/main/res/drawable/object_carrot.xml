@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Carrot -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <path android:fillColor="#F5F0E8" android:pathData="M200,200 L0,200 L0,0 L200,0 Z"/>
+    <!-- Carrot body (tapered) -->
+    <path android:fillColor="#FF7F00" android:strokeColor="#CC5500" android:strokeWidth="2.5"
+        android:pathData="M80,45 Q120,45 125,50 Q130,80 110,165 Q100,175 90,165 Q70,80 75,50 Q78,47 80,45 Z"/>
+    <!-- Surface ring lines -->
+    <path android:fillColor="@android:color/transparent" android:strokeColor="#CC5500" android:strokeWidth="1.5"
+        android:pathData="M78,80 Q100,85 122,80"/>
+    <path android:fillColor="@android:color/transparent" android:strokeColor="#CC5500" android:strokeWidth="1.5"
+        android:pathData="M80,110 Q100,115 120,110"/>
+    <path android:fillColor="@android:color/transparent" android:strokeColor="#CC5500" android:strokeWidth="1.5"
+        android:pathData="M83,140 Q100,145 117,140"/>
+    <!-- Leafy tops -->
+    <path android:fillColor="#228833" android:strokeColor="#116622" android:strokeWidth="2"
+        android:pathData="M85,45 Q75,20 65,15 Q75,30 85,45 Z"/>
+    <path android:fillColor="#228833" android:strokeColor="#116622" android:strokeWidth="2"
+        android:pathData="M95,45 Q95,15 100,10 Q105,15 105,45 Z"/>
+    <path android:fillColor="#228833" android:strokeColor="#116622" android:strokeWidth="2"
+        android:pathData="M115,45 Q125,20 135,15 Q125,30 115,45 Z"/>
+    <path android:fillColor="#228833" android:strokeColor="#116622" android:strokeWidth="2"
+        android:pathData="M90,45 Q82,22 75,22 Q83,32 90,45 Z"/>
+    <path android:fillColor="#228833" android:strokeColor="#116622" android:strokeWidth="2"
+        android:pathData="M108,45 Q118,22 125,22 Q117,32 108,45 Z"/>
+</vector>

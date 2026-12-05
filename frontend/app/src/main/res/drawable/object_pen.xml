@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Pen (ballpoint, diagonal) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <path android:fillColor="#F5F0E8" android:pathData="M200,200 L0,200 L0,0 L200,0 Z"/>
+    <!-- Pen barrel (diagonal orientation) -->
+    <path android:fillColor="#2255AA" android:strokeColor="#112288" android:strokeWidth="2.5"
+        android:pathData="M38,30 Q50,22 58,30 L162,155 Q158,165 148,162 Z"/>
+    <!-- Clip -->
+    <path android:fillColor="#C8A060" android:strokeColor="#8B6020" android:strokeWidth="2"
+        android:pathData="M50,25 L55,32 L50,145 L44,138 Z"/>
+    <!-- Cap section -->
+    <path android:fillColor="#112288" android:strokeColor="#001166" android:strokeWidth="2"
+        android:pathData="M38,30 Q50,22 58,30 L70,45 Q58,40 46,47 Z"/>
+    <!-- Tip taper -->
+    <path android:fillColor="#888888" android:strokeColor="#444444" android:strokeWidth="2"
+        android:pathData="M148,162 Q158,165 162,155 L170,170 Q163,178 155,170 Z"/>
+    <!-- Ball tip -->
+    <path android:fillColor="#333333" android:strokeColor="@android:color/transparent"
+        android:pathData="M162,168 A3,3 0 1,1 161.9,168 Z"/>
+    <!-- Grip section (textured) -->
+    <path android:fillColor="#1A3D88" android:strokeColor="#112288" android:strokeWidth="1"
+        android:pathData="M130,130 Q135,122 143,130 Q138,138 130,130 Z"/>
+</vector>

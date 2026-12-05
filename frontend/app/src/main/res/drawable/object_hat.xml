@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Hat (baseball cap side view) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <path android:fillColor="#F5F0E8" android:pathData="M200,200 L0,200 L0,0 L200,0 Z"/>
+    <!-- Cap crown -->
+    <path android:fillColor="#CC3333" android:strokeColor="#882222" android:strokeWidth="2.5"
+        android:pathData="M30,110 Q30,45 100,45 Q165,45 165,100 L165,110 Z"/>
+    <!-- Bill / brim -->
+    <path android:fillColor="#882222" android:strokeColor="#662222" android:strokeWidth="2"
+        android:pathData="M30,110 L175,110 Q185,115 175,125 L30,125 Q20,120 30,110 Z"/>
+    <!-- Sweatband line -->
+    <path android:fillColor="@android:color/transparent" android:strokeColor="#882222" android:strokeWidth="1.5"
+        android:pathData="M30,108 Q100,118 165,108"/>
+    <!-- Button on top -->
+    <path android:fillColor="#882222" android:strokeColor="#662222" android:strokeWidth="1.5"
+        android:pathData="M97,45 A5,5 0 1,1 96.9,45 Z"/>
+    <!-- Panel seam -->
+    <path android:fillColor="@android:color/transparent" android:strokeColor="#882222" android:strokeWidth="1.5"
+        android:pathData="M100,45 L100,110"/>
+</vector>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Classic telephone handset on base -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <path android:fillColor="#F5F0E8" android:pathData="M200,200 L0,200 L0,0 L200,0 Z"/>
+    <!-- Base body -->
+    <path android:fillColor="#222222" android:strokeColor="#111111" android:strokeWidth="2.5"
+        android:pathData="M25,100 Q25,170 100,175 Q175,170 175,100 L170,90 Q100,80 30,90 Z"/>
+    <!-- Dial circle -->
+    <path android:fillColor="#333333" android:strokeColor="#555555" android:strokeWidth="2"
+        android:pathData="M100,120 A30,30 0 1,1 99.9,120 Z"/>
+    <!-- Dial holes -->
+    <path android:fillColor="#111111" android:strokeColor="@android:color/transparent"
+        android:pathData="M100,97 A5,5 0 1,1 99.9,97 Z"/>
+    <path android:fillColor="#111111" android:strokeColor="@android:color/transparent"
+        android:pathData="M116,103 A5,5 0 1,1 115.9,103 Z"/>
+    <path android:fillColor="#111111" android:strokeColor="@android:color/transparent"
+        android:pathData="M122,120 A5,5 0 1,1 121.9,120 Z"/>
+    <path android:fillColor="#111111" android:strokeColor="@android:color/transparent"
+        android:pathData="M116,137 A5,5 0 1,1 115.9,137 Z"/>
+    <path android:fillColor="#111111" android:strokeColor="@android:color/transparent"
+        android:pathData="M100,143 A5,5 0 1,1 99.9,143 Z"/>
+    <path android:fillColor="#111111" android:strokeColor="@android:color/transparent"
+        android:pathData="M84,137 A5,5 0 1,1 83.9,137 Z"/>
+    <path android:fillColor="#111111" android:strokeColor="@android:color/transparent"
+        android:pathData="M78,120 A5,5 0 1,1 77.9,120 Z"/>
+    <path android:fillColor="#111111" android:strokeColor="@android:color/transparent"
+        android:pathData="M84,103 A5,5 0 1,1 83.9,103 Z"/>
+    <!-- Handset cradle -->
+    <path android:fillColor="#444444" android:strokeColor="#222222" android:strokeWidth="2"
+        android:pathData="M30,90 Q50,80 80,82 Q100,78 120,82 Q150,80 170,90"/>
+    <!-- Handset -->
+    <path android:fillColor="#333333" android:strokeColor="#222222" android:strokeWidth="2.5"
+        android:pathData="M38,88 Q38,65 55,58 Q70,65 70,82 L80,82 L85,70 Q85,45 100,40 Q115,45 115,70 L120,82 L130,82 Q130,65 145,58 Q162,65 162,88 Z"/>
+</vector>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Clock (wall clock) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <path android:fillColor="#F5F0E8" android:pathData="M200,200 L0,200 L0,0 L200,0 Z"/>
+    <!-- Clock face -->
+    <path android:fillColor="#FFFFFF" android:strokeColor="#444444" android:strokeWidth="5"
+        android:pathData="M100,15 A85,85 0 1,1 99.9,15 Z"/>
+    <!-- Hour markers -->
+    <path android:fillColor="#444444" android:strokeColor="@android:color/transparent"
+        android:pathData="M97,20 L103,20 L103,32 L97,32 Z"/>
+    <path android:fillColor="#444444" android:strokeColor="@android:color/transparent"
+        android:pathData="M97,168 L103,168 L103,180 L97,180 Z"/>
+    <path android:fillColor="#444444" android:strokeColor="@android:color/transparent"
+        android:pathData="M20,97 L20,103 L32,103 L32,97 Z"/>
+    <path android:fillColor="#444444" android:strokeColor="@android:color/transparent"
+        android:pathData="M168,97 L168,103 L180,103 L180,97 Z"/>
+    <!-- Hour hand (pointing to 10) -->
+    <path android:fillColor="@android:color/transparent" android:strokeColor="#222222" android:strokeWidth="5"
+        android:pathData="M100,100 L65,55"/>
+    <!-- Minute hand (pointing to 2) -->
+    <path android:fillColor="@android:color/transparent" android:strokeColor="#222222" android:strokeWidth="3"
+        android:pathData="M100,100 L135,45"/>
+    <!-- Center dot -->
+    <path android:fillColor="#333333" android:strokeColor="@android:color/transparent"
+        android:pathData="M97,97 A5,5 0 1,1 96.9,97 Z"/>
+    <!-- Clock rim shadow -->
+    <path android:fillColor="@android:color/transparent" android:strokeColor="#CCCCCC" android:strokeWidth="3"
+        android:pathData="M100,18 A82,82 0 0,1 182,100"/>
+</vector>

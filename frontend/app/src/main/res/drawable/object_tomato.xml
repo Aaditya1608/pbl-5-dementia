@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Tomato -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <path android:fillColor="#F5F0E8" android:pathData="M200,200 L0,200 L0,0 L200,0 Z"/>
+    <!-- Tomato body -->
+    <path android:fillColor="#CC2222" android:strokeColor="#881111" android:strokeWidth="2.5"
+        android:pathData="M100,35 Q155,35 165,80 Q175,130 145,158 Q120,175 100,172 Q80,175 55,158 Q25,130 35,80 Q45,35 100,35 Z"/>
+    <!-- Stem leaves (calyx) -->
+    <path android:fillColor="#228833" android:strokeColor="#116622" android:strokeWidth="1.5"
+        android:pathData="M100,35 Q95,20 85,22 Q90,33 100,35 Z"/>
+    <path android:fillColor="#228833" android:strokeColor="#116622" android:strokeWidth="1.5"
+        android:pathData="M100,35 Q115,22 110,18 Q104,28 100,35 Z"/>
+    <path android:fillColor="#228833" android:strokeColor="#116622" android:strokeWidth="1.5"
+        android:pathData="M100,35 Q88,15 80,20 Q88,30 100,35 Z"/>
+    <path android:fillColor="#228833" android:strokeColor="#116622" android:strokeWidth="1.5"
+        android:pathData="M100,35 Q112,15 120,20 Q112,30 100,35 Z"/>
+    <!-- Stem -->
+    <path android:fillColor="@android:color/transparent" android:strokeColor="#553311" android:strokeWidth="2.5"
+        android:pathData="M100,35 L100,20"/>
+    <!-- Highlight -->
+    <path android:fillColor="#FF6666" android:strokeColor="@android:color/transparent"
+        android:pathData="M62,65 Q70,55 80,62 Q73,72 62,65 Z"/>
+</vector>

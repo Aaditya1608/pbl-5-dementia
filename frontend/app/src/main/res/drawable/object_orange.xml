@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Orange -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <path android:fillColor="#F5F0E8" android:pathData="M200,200 L0,200 L0,0 L200,0 Z"/>
+    <!-- Orange body -->
+    <path android:fillColor="#FF8C00" android:strokeColor="#CC6600" android:strokeWidth="2.5"
+        android:pathData="M100,25 A75,75 0 1,1 99.9,25 Z"/>
+    <!-- Navel dimple -->
+    <path android:fillColor="#CC6600" android:strokeColor="#AA4400" android:strokeWidth="1.5"
+        android:pathData="M100,160 A10,8 0 1,1 99.9,160 Z"/>
+    <!-- Stem -->
+    <path android:fillColor="@android:color/transparent" android:strokeColor="#553311" android:strokeWidth="3"
+        android:pathData="M100,25 L100,15 Q104,10 108,12"/>
+    <!-- Leaf -->
+    <path android:fillColor="#228833" android:strokeColor="#116622" android:strokeWidth="1.5"
+        android:pathData="M100,18 Q112,10 115,18 Q108,22 100,18 Z"/>
+    <!-- Surface texture dots -->
+    <path android:fillColor="#CC6600" android:strokeColor="@android:color/transparent"
+        android:pathData="M70,70 A3,3 0 1,1 69.9,70 Z"/>
+    <path android:fillColor="#CC6600" android:strokeColor="@android:color/transparent"
+        android:pathData="M130,80 A3,3 0 1,1 129.9,80 Z"/>
+    <path android:fillColor="#CC6600" android:strokeColor="@android:color/transparent"
+        android:pathData="M90,120 A3,3 0 1,1 89.9,120 Z"/>
+    <path android:fillColor="#CC6600" android:strokeColor="@android:color/transparent"
+        android:pathData="M120,110 A3,3 0 1,1 119.9,110 Z"/>
+    <!-- Highlight -->
+    <path android:fillColor="#FFCC66" android:strokeColor="@android:color/transparent"
+        android:pathData="M60,55 Q70,45 78,52 Q70,60 60,55 Z"/>
+</vector>

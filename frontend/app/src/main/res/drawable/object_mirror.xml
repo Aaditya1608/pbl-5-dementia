@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Hand mirror -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <path android:fillColor="#F5F0E8" android:pathData="M200,200 L0,200 L0,0 L200,0 Z"/>
+    <!-- Mirror glass -->
+    <path android:fillColor="#D0EAF8" android:strokeColor="#888888" android:strokeWidth="4"
+        android:pathData="M100,20 A55,55 0 1,1 99.9,20 Z"/>
+    <!-- Mirror frame -->
+    <path android:fillColor="@android:color/transparent" android:strokeColor="#C8A060" android:strokeWidth="6"
+        android:pathData="M100,20 A55,55 0 1,1 99.9,20 Z"/>
+    <!-- Reflection glint -->
+    <path android:fillColor="#FFFFFF" android:strokeColor="@android:color/transparent"
+        android:pathData="M65,45 Q70,40 75,50 Q70,55 65,45 Z"/>
+    <!-- Handle -->
+    <path android:fillColor="#C8A060" android:strokeColor="#8B6020" android:strokeWidth="3"
+        android:pathData="M93,75 L107,75 L107,165 Q100,170 93,165 Z"/>
+</vector>

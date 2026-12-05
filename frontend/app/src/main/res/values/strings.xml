@@ -93,4 +93,34 @@
     <string name="sequence_save_failed">Unable to save your progress. Please try again.</string>
     <string name="sequence_save_retry">Retry</string>
     <string name="sequence_back_to_games">Back to Games</string>
+
+    <!-- Object Recognition (GAME_003) -->
+    <string name="objrec_game_title">Object Recognition</string>
+    <string name="objrec_desc">Identify everyday objects from photographs.</string>
+
+    <!-- Description screen instructions -->
+    <string name="objrec_instructions">1. Look carefully at the photograph.\n2. Identify the object shown.\n3. Select the correct answer from four choices.\n4. You get one attempt per question.\n5. Complete all 10 questions.</string>
+
+    <!-- Gameplay screen -->
+    <string name="objrec_question_format">Question %1$d / 10</string>
+    <string name="objrec_prompt">What is this object?</string>
+    <string name="objrec_feedback_correct">Correct! Well done!</string>
+    <string name="objrec_feedback_incorrect">The correct answer is %1$s.</string>
+    <string name="objrec_photo_cd">Photograph of an everyday object</string>
+    <string name="objrec_choice_cd">Answer choice: %1$s</string>
+    <string name="objrec_question_number_cd">Question number indicator</string>
+    <string name="objrec_progress_cd">Game progress bar</string>
+
+    <!-- Exit dialog -->
+    <string name="objrec_exit_title">Exit Game?</string>
+    <string name="objrec_exit_message">Are you sure you want to exit the game? Your progress will be lost.</string>
+    <string name="objrec_exit_continue">Continue Playing</string>
+    <string name="objrec_exit_confirm">Exit Game</string>
+
+    <!-- Results screen -->
+    <string name="objrec_results_title">Game Completed!</string>
+    <string name="objrec_results_message_perfect">Outstanding! You identified every object correctly!</string>
+    <string name="objrec_results_message_great">Well done! You recognised most objects correctly.</string>
+    <string name="objrec_results_message_encouraging">Good effort! Keep practising to improve your score.</string>
+    <string name="objrec_trophy_cd">Trophy icon</string>
 </resources>

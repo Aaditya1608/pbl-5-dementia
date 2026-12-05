@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Chair (simple wooden chair) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <path android:fillColor="#F5F0E8" android:pathData="M200,200 L0,200 L0,0 L200,0 Z"/>
+    <!-- Back left leg -->
+    <path android:fillColor="#8B4513" android:strokeColor="#5C2D00" android:strokeWidth="2"
+        android:pathData="M55,110 L50,180 L60,180 L65,110 Z"/>
+    <!-- Back right leg -->
+    <path android:fillColor="#8B4513" android:strokeColor="#5C2D00" android:strokeWidth="2"
+        android:pathData="M135,110 L140,180 L150,180 L145,110 Z"/>
+    <!-- Front left leg -->
+    <path android:fillColor="#8B4513" android:strokeColor="#5C2D00" android:strokeWidth="2"
+        android:pathData="M60,110 L55,180 L65,180 L70,110 Z"/>
+    <!-- Front right leg -->
+    <path android:fillColor="#8B4513" android:strokeColor="#5C2D00" android:strokeWidth="2"
+        android:pathData="M140,110 L135,180 L145,180 L150,110 Z"/>
+    <!-- Seat -->
+    <path android:fillColor="#C87941" android:strokeColor="#5C2D00" android:strokeWidth="2.5"
+        android:pathData="M45,100 L155,100 L150,115 L50,115 Z"/>
+    <!-- Back lower rail -->
+    <path android:fillColor="#8B4513" android:strokeColor="#5C2D00" android:strokeWidth="2"
+        android:pathData="M55,70 L145,70 L145,80 L55,80 Z"/>
+    <!-- Back upper rail -->
+    <path android:fillColor="#C87941" android:strokeColor="#5C2D00" android:strokeWidth="2.5"
+        android:pathData="M50,30 L150,30 L150,45 L50,45 Z"/>
+    <!-- Back side posts -->
+    <path android:fillColor="#8B4513" android:strokeColor="#5C2D00" android:strokeWidth="2"
+        android:pathData="M55,30 L60,110"/>
+    <path android:fillColor="#8B4513" android:strokeColor="#5C2D00" android:strokeWidth="2"
+        android:pathData="M145,30 L140,110"/>
+</vector>

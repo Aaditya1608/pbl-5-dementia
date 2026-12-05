@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Wallet (bi-fold, closed) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <path android:fillColor="#F5F0E8" android:pathData="M200,200 L0,200 L0,0 L200,0 Z"/>
+    <!-- Wallet body -->
+    <path android:fillColor="#6B3A1F" android:strokeColor="#3A1A00" android:strokeWidth="3"
+        android:pathData="M25,65 Q25,55 35,55 L165,55 Q175,55 175,65 L175,145 Q175,155 165,155 L35,155 Q25,155 25,145 Z"/>
+    <!-- Fold line (center) -->
+    <path android:fillColor="@android:color/transparent" android:strokeColor="#3A1A00" android:strokeWidth="2.5"
+        android:pathData="M100,55 L100,155"/>
+    <!-- Card slot on left -->
+    <path android:fillColor="#553011" android:strokeColor="#3A1A00" android:strokeWidth="1.5"
+        android:pathData="M32,75 L95,75 L95,100 L32,100 Z"/>
+    <path android:fillColor="#774422" android:strokeColor="#3A1A00" android:strokeWidth="1.5"
+        android:pathData="M32,100 L95,100 L95,125 L32,125 Z"/>
+    <!-- Bill pocket on right (note sticking out) -->
+    <path android:fillColor="#228833" android:strokeColor="#116622" android:strokeWidth="1.5"
+        android:pathData="M108,65 L168,65 L168,80 L108,80 Z"/>
+    <path android:fillColor="#553011" android:strokeColor="#3A1A00" android:strokeWidth="1.5"
+        android:pathData="M108,80 L168,80 L168,145 L108,145 Z"/>
+    <!-- Snap button -->
+    <path android:fillColor="#C8A060" android:strokeColor="#8B6020" android:strokeWidth="2"
+        android:pathData="M97,103 A6,6 0 1,1 96.9,103 Z"/>
+</vector>

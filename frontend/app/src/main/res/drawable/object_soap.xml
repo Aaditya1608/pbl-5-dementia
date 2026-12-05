@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Soap bar -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <path android:fillColor="#F5F0E8" android:pathData="M200,200 L0,200 L0,0 L200,0 Z"/>
+    <!-- Soap bar -->
+    <path android:fillColor="#F7E0F0" android:strokeColor="#CC88BB" android:strokeWidth="3"
+        android:pathData="M40,75 Q40,55 100,55 Q160,55 160,75 L160,135 Q160,155 100,155 Q40,155 40,135 Z"/>
+    <!-- Soap logo indent -->
+    <path android:fillColor="@android:color/transparent" android:strokeColor="#CC88BB" android:strokeWidth="2"
+        android:pathData="M65,90 Q100,80 135,90"/>
+    <path android:fillColor="@android:color/transparent" android:strokeColor="#CC88BB" android:strokeWidth="2"
+        android:pathData="M65,105 Q100,95 135,105"/>
+    <!-- Bubbles -->
+    <path android:fillColor="@android:color/transparent" android:strokeColor="#AACCFF" android:strokeWidth="2"
+        android:pathData="M80,45 A6,6 0 1,1 79.9,45 Z"/>
+    <path android:fillColor="@android:color/transparent" android:strokeColor="#AACCFF" android:strokeWidth="2"
+        android:pathData="M100,38 A5,5 0 1,1 99.9,38 Z"/>
+    <path android:fillColor="@android:color/transparent" android:strokeColor="#AACCFF" android:strokeWidth="2"
+        android:pathData="M120,43 A7,7 0 1,1 119.9,43 Z"/>
+</vector>

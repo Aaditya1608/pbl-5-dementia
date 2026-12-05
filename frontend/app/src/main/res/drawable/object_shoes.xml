@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Shoe (sneaker side view) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <path android:fillColor="#F5F0E8" android:pathData="M200,200 L0,200 L0,0 L200,0 Z"/>
+    <!-- Sole -->
+    <path android:fillColor="#333333" android:strokeColor="#222222" android:strokeWidth="2"
+        android:pathData="M20,145 Q20,160 100,160 Q180,160 180,145 L175,138 Q100,130 25,138 Z"/>
+    <!-- Upper shoe body -->
+    <path android:fillColor="#FFFFFF" android:strokeColor="#444444" android:strokeWidth="2.5"
+        android:pathData="M25,138 Q30,80 70,70 Q100,65 130,70 L175,100 L175,138 Q100,130 25,138 Z"/>
+    <!-- Toe cap -->
+    <path android:fillColor="#EEEEEE" android:strokeColor="#444444" android:strokeWidth="2"
+        android:pathData="M25,138 Q30,100 65,88 Q50,120 25,138 Z"/>
+    <!-- Laces area -->
+    <path android:fillColor="#DDDDDD" android:strokeColor="#888888" android:strokeWidth="1.5"
+        android:pathData="M80,72 L80,115 Q95,112 115,115 L115,72 Z"/>
+    <!-- Lace crosses -->
+    <path android:fillColor="@android:color/transparent" android:strokeColor="#2255AA" android:strokeWidth="1.5"
+        android:pathData="M82,80 L113,80 M82,88 L113,88 M82,96 L113,96 M82,104 L113,104"/>
+    <!-- Heel counter -->
+    <path android:fillColor="#CCCCCC" android:strokeColor="#444444" android:strokeWidth="2"
+        android:pathData="M155,78 Q180,100 175,138 L155,135 Z"/>
+</vector>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Sock (single) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <path android:fillColor="#F5F0E8" android:pathData="M200,200 L0,200 L0,0 L200,0 Z"/>
+    <!-- Sock body -->
+    <path android:fillColor="#FFFFFF" android:strokeColor="#888888" android:strokeWidth="2.5"
+        android:pathData="M70,20 L70,120 Q70,155 110,160 Q145,155 145,125 L145,120 L125,120 Q125,140 110,142 Q95,140 95,120 L70,120 Z"/>
+    <!-- Cuff top -->
+    <path android:fillColor="#CCCCCC" android:strokeColor="#888888" android:strokeWidth="2"
+        android:pathData="M70,20 L70,45 L95,45 L95,20 Q83,15 70,20 Z"/>
+    <!-- Cuff ribbing -->
+    <path android:fillColor="@android:color/transparent" android:strokeColor="#999999" android:strokeWidth="1.5"
+        android:pathData="M72,28 L93,28 M72,34 L93,34 M72,40 L93,40"/>
+    <!-- Heel -->
+    <path android:fillColor="#DDDDDD" android:strokeColor="#888888" android:strokeWidth="2"
+        android:pathData="M95,120 Q95,145 115,148 Q130,145 130,130 L145,125 L145,120 Z"/>
+    <!-- Toe -->
+    <path android:fillColor="#DDDDDD" android:strokeColor="#888888" android:strokeWidth="2"
+        android:pathData="M95,145 Q100,162 115,162 Q130,162 140,148 Q138,142 125,138 Q110,138 95,145 Z"/>
+</vector>

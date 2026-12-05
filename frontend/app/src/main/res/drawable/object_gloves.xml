@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Gloves (single winter glove) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <path android:fillColor="#F5F0E8" android:pathData="M200,200 L0,200 L0,0 L200,0 Z"/>
+    <!-- Thumb -->
+    <path android:fillColor="#C84040" android:strokeColor="#882222" android:strokeWidth="2.5"
+        android:pathData="M55,95 Q40,80 40,65 Q40,50 55,55 Q60,65 60,95 Z"/>
+    <!-- Palm and fingers area -->
+    <path android:fillColor="#C84040" android:strokeColor="#882222" android:strokeWidth="2.5"
+        android:pathData="M60,35 L60,110 Q60,125 100,130 Q140,125 140,110 L140,35 Q100,25 60,35 Z"/>
+    <!-- Finger dividers (subtle) -->
+    <path android:fillColor="@android:color/transparent" android:strokeColor="#882222" android:strokeWidth="1.5"
+        android:pathData="M80,35 L80,65 M100,25 L100,65 M120,35 L120,65"/>
+    <!-- Wrist cuff -->
+    <path android:fillColor="#882222" android:strokeColor="#662222" android:strokeWidth="2"
+        android:pathData="M60,110 Q100,120 140,110 L140,145 Q100,155 60,145 Z"/>
+    <!-- Cuff ribbing lines -->
+    <path android:fillColor="@android:color/transparent" android:strokeColor="#C84040" android:strokeWidth="1.5"
+        android:pathData="M62,118 Q100,128 138,118 M62,128 Q100,138 138,128 M62,138 Q100,148 138,138"/>
+</vector>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Umbrella (open) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <path android:fillColor="#F5F0E8" android:pathData="M200,200 L0,200 L0,0 L200,0 Z"/>
+    <!-- Canopy panels (alternating colours) -->
+    <path android:fillColor="#2255AA" android:strokeColor="#112288" android:strokeWidth="1.5"
+        android:pathData="M100,50 Q60,55 25,95 L100,95 Z"/>
+    <path android:fillColor="#CC2222" android:strokeColor="#881111" android:strokeWidth="1.5"
+        android:pathData="M100,50 Q68,52 55,95 L100,95 Z"/>
+    <path android:fillColor="#2255AA" android:strokeColor="#112288" android:strokeWidth="1.5"
+        android:pathData="M100,50 Q100,52 100,95 Q85,55 100,50 Z"/>
+    <path android:fillColor="#CC2222" android:strokeColor="#881111" android:strokeWidth="1.5"
+        android:pathData="M100,50 Q115,52 115,95 Q100,52 100,50 Z"/>
+    <path android:fillColor="#2255AA" android:strokeColor="#112288" android:strokeWidth="1.5"
+        android:pathData="M100,50 Q132,52 145,95 L100,95 Z"/>
+    <path android:fillColor="#CC2222" android:strokeColor="#881111" android:strokeWidth="1.5"
+        android:pathData="M100,50 Q140,55 175,95 L100,95 Z"/>
+    <!-- Canopy outline -->
+    <path android:fillColor="@android:color/transparent" android:strokeColor="#112288" android:strokeWidth="2.5"
+        android:pathData="M25,95 Q100,30 175,95 Z"/>
+    <!-- Canopy bottom edge -->
+    <path android:fillColor="@android:color/transparent" android:strokeColor="#112288" android:strokeWidth="2"
+        android:pathData="M25,95 Q100,100 175,95"/>
+    <!-- Ribs -->
+    <path android:fillColor="@android:color/transparent" android:strokeColor="#888888" android:strokeWidth="1"
+        android:pathData="M100,50 L25,95 M100,50 L55,95 M100,50 L80,97 M100,50 L120,97 M100,50 L145,95 M100,50 L175,95"/>
+    <!-- Shaft -->
+    <path android:fillColor="#888888" android:strokeColor="#555555" android:strokeWidth="3"
+        android:pathData="M100,50 L100,170"/>
+    <!-- Curved handle -->
+    <path android:fillColor="@android:color/transparent" android:strokeColor="#8B4513" android:strokeWidth="5"
+        android:pathData="M100,170 Q100,185 85,185 Q70,185 70,172"/>
+    <!-- Top ferrule -->
+    <path android:fillColor="#888888" android:strokeColor="#555555" android:strokeWidth="2"
+        android:pathData="M97,47 L103,47 L103,53 L97,53 Z"/>
+</vector>

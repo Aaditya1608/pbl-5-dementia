@@ -76,6 +76,12 @@
             android:exported="false"
             android:windowSoftInputMode="adjustResize" />
         <activity
+            android:name=".dashboard.patient.games.objectrecognition.ObjectRecognitionGameActivity"
+            android:exported="false" />
+        <activity
+            android:name=".dashboard.patient.games.objectrecognition.ObjectRecognitionResultsActivity"
+            android:exported="false" />
+        <activity
             android:name=".dashboard.patient.GameHistoryDetailsActivity"
             android:exported="false" />
     </application>

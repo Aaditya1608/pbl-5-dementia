@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Banana -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <path android:fillColor="#F5F0E8" android:pathData="M200,200 L0,200 L0,0 L200,0 Z"/>
+    <!-- Banana body (curved) -->
+    <path android:fillColor="#F5D020" android:strokeColor="#C8A000" android:strokeWidth="3"
+        android:pathData="M45,150 Q40,110 60,80 Q80,50 120,40 Q155,35 165,55 Q170,70 155,80 Q130,90 105,95 Q80,100 65,120 Q55,138 60,158 Q50,162 45,150 Z"/>
+    <!-- Stem tip -->
+    <path android:fillColor="#8B6500" android:strokeColor="#5C4000" android:strokeWidth="2"
+        android:pathData="M160,52 Q168,48 170,55 Q168,62 160,58 Z"/>
+    <!-- Bottom tip -->
+    <path android:fillColor="#C8A000" android:strokeColor="#8B6500" android:strokeWidth="2"
+        android:pathData="M45,150 Q40,160 42,165 Q46,163 48,155 Z"/>
+    <!-- Highlight (ridge line) -->
+    <path android:fillColor="@android:color/transparent" android:strokeColor="#FFFFAA" android:strokeWidth="2"
+        android:pathData="M55,140 Q70,110 95,90 Q120,72 145,60"/>
+</vector>

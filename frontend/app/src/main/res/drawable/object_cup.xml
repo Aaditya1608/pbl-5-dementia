@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Cup -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <path android:fillColor="#F5F0E8" android:pathData="M200,200 L0,200 L0,0 L200,0 Z"/>
+    <!-- Cup body -->
+    <path android:fillColor="#FFFFFF" android:strokeColor="#444444" android:strokeWidth="4"
+        android:pathData="M55,70 L145,70 L135,150 Q100,165 65,150 Z"/>
+    <!-- Cup rim -->
+    <path android:fillColor="@android:color/transparent" android:strokeColor="#444444" android:strokeWidth="4"
+        android:pathData="M50,65 Q100,55 150,65"/>
+    <!-- Handle -->
+    <path android:fillColor="@android:color/transparent" android:strokeColor="#444444" android:strokeWidth="4"
+        android:pathData="M145,90 Q175,90 175,115 Q175,140 145,140"/>
+    <!-- Liquid surface -->
+    <path android:fillColor="#C47F3B" android:strokeColor="@android:color/transparent"
+        android:pathData="M60,85 L140,85 L138,100 Q100,108 62,100 Z"/>
+</vector>

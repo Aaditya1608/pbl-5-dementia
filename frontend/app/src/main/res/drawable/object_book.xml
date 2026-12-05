@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Book (closed, slight 3D angle) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <path android:fillColor="#F5F0E8" android:pathData="M200,200 L0,200 L0,0 L200,0 Z"/>
+    <!-- Pages (side) -->
+    <path android:fillColor="#F5F5EE" android:strokeColor="#CCCCAA" android:strokeWidth="1.5"
+        android:pathData="M148,42 L165,55 L165,165 L148,152 Z"/>
+    <!-- Book cover front -->
+    <path android:fillColor="#2255AA" android:strokeColor="#112288" android:strokeWidth="2.5"
+        android:pathData="M35,42 L148,42 L148,152 L35,152 Z"/>
+    <!-- Spine -->
+    <path android:fillColor="#112288" android:strokeColor="#001166" android:strokeWidth="2"
+        android:pathData="M35,42 L35,152 L35,152"/>
+    <!-- Pages lines on side -->
+    <path android:fillColor="@android:color/transparent" android:strokeColor="#DDDDCC" android:strokeWidth="0.8"
+        android:pathData="M149,55 L164,55 M149,70 L164,70 M149,85 L164,85 M149,100 L164,100 M149,115 L164,115 M149,130 L164,130 M149,145 L164,145"/>
+    <!-- Title lines on cover -->
+    <path android:fillColor="#FFFFFF" android:strokeColor="@android:color/transparent"
+        android:pathData="M50,65 L133,65 L133,72 L50,72 Z"/>
+    <path android:fillColor="#FFFFFF" android:strokeColor="@android:color/transparent"
+        android:pathData="M50,78 L110,78 L110,85 L50,85 Z"/>
+    <!-- Author line -->
+    <path android:fillColor="#8899CC" android:strokeColor="@android:color/transparent"
+        android:pathData="M50,120 L120,120 L120,126 L50,126 Z"/>
+</vector>

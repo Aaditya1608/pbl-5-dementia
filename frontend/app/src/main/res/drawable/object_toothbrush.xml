@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Toothbrush -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <path android:fillColor="#F5F0E8" android:pathData="M200,200 L0,200 L0,0 L200,0 Z"/>
+    <!-- Handle -->
+    <path android:fillColor="#4A90D9" android:strokeColor="#2255AA" android:strokeWidth="2.5"
+        android:pathData="M90,110 L90,180 Q100,185 110,180 L110,110 Z"/>
+    <!-- Neck -->
+    <path android:fillColor="#4A90D9" android:strokeColor="#2255AA" android:strokeWidth="2.5"
+        android:pathData="M93,80 L107,80 L110,110 L90,110 Z"/>
+    <!-- Head backing -->
+    <path android:fillColor="#2255AA" android:strokeColor="#2255AA" android:strokeWidth="2"
+        android:pathData="M80,30 L120,30 L120,80 L80,80 Z"/>
+    <!-- Bristle rows -->
+    <path android:fillColor="#FFFFFF" android:strokeColor="@android:color/transparent"
+        android:pathData="M83,33 L87,33 L87,70 L83,70 Z"/>
+    <path android:fillColor="#FFFFFF" android:strokeColor="@android:color/transparent"
+        android:pathData="M91,33 L95,33 L95,70 L91,70 Z"/>
+    <path android:fillColor="#FFFFFF" android:strokeColor="@android:color/transparent"
+        android:pathData="M99,33 L103,33 L103,70 L99,70 Z"/>
+    <path android:fillColor="#FFFFFF" android:strokeColor="@android:color/transparent"
+        android:pathData="M107,33 L111,33 L111,70 L107,70 Z"/>
+    <path android:fillColor="#FFFFFF" android:strokeColor="@android:color/transparent"
+        android:pathData="M115,33 L119,33 L119,70 L115,70 Z"/>
+</vector>

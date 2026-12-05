@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Apple -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <path android:fillColor="#F5F0E8" android:pathData="M200,200 L0,200 L0,0 L200,0 Z"/>
+    <!-- Apple body -->
+    <path android:fillColor="#CC2222" android:strokeColor="#881111" android:strokeWidth="2.5"
+        android:pathData="M100,45 Q145,45 155,90 Q165,135 140,160 Q120,175 100,170 Q80,175 60,160 Q35,135 45,90 Q55,45 100,45 Z"/>
+    <!-- Apple indent top (cleft) -->
+    <path android:fillColor="#881111" android:strokeColor="@android:color/transparent"
+        android:pathData="M95,45 Q100,38 105,45 Q100,50 95,45 Z"/>
+    <!-- Stem -->
+    <path android:fillColor="@android:color/transparent" android:strokeColor="#553311" android:strokeWidth="3"
+        android:pathData="M100,45 L102,25 Q107,18 115,20"/>
+    <!-- Leaf -->
+    <path android:fillColor="#228833" android:strokeColor="#116622" android:strokeWidth="1.5"
+        android:pathData="M102,32 Q118,22 122,30 Q115,38 102,32 Z"/>
+    <!-- Highlight -->
+    <path android:fillColor="#FF6666" android:strokeColor="@android:color/transparent"
+        android:pathData="M65,70 Q72,60 80,65 Q75,75 65,70 Z"/>
+</vector>
