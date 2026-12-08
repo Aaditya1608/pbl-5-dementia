@@ -92,7 +92,7 @@ def get_patient(
     response_model=CaregiverDetailsResponse,
     status_code=status.HTTP_200_OK
 )
-def get_patient(
+def get_caregiver(
     db: Session = Depends(get_db),
     current_user = Depends(get_current_user)
 ):

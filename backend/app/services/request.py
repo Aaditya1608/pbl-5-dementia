@@ -219,6 +219,7 @@ def get_caregivers_requests(db: Session, current_user: User):
 
         responses.append(
             ToPatient(
+                request_id=request.id,
                 patient_id=patient.id,
                 patient_name=patient.full_name,
                 patient_email=patient_user.email,

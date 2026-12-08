@@ -29,6 +29,7 @@ class CaregiverRequestUpdate(BaseModel):
     action: CaregiverRequestAction
 
 class ToPatient(BaseModel):
+    request_id: UUID
     patient_id: UUID
     patient_name: str
     patient_email: EmailStr
