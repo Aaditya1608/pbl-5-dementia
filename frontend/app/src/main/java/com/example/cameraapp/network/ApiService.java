@@ -5,6 +5,10 @@ import com.example.cameraapp.network.games.GameResponse;
 import com.example.cameraapp.network.profile.PatientProfileResponse;
 import com.example.cameraapp.network.requests.CaregiverRequestAction;
 import com.example.cameraapp.network.requests.PatientRequestsResponse;
+import com.example.cameraapp.network.caregiver.CaregiverPatientResponse;
+import com.example.cameraapp.network.caregiver.OutgoingRequestResponse;
+import com.example.cameraapp.network.caregiver.CaregiverProfileResponse;
+import com.example.cameraapp.network.caregiver.CreateCaregiverRequest;
 
 import java.util.List;
 
@@ -59,4 +63,27 @@ public interface ApiService {
     Call<GameResponse> postGameProgress(
             @Body GameRequest request
     );
+    // Caregiver: Associated patients
+    @GET("api/v1/caregiver-requests/patients")
+    Call<List<CaregiverPatientResponse>> getCaregiverPatients();
+
+    // Caregiver: Outgoing requests
+    @GET("api/v1/caregiver-requests/sent")
+    Call<List<OutgoingRequestResponse>> getOutgoingRequests();
+
+    // Caregiver: Create request
+    @POST("api/v1/caregiver-requests/")
+    Call<ResponseBody> createCaregiverRequest(
+            @Body CreateCaregiverRequest request
+    );
+
+    // Caregiver: Cancel outgoing request
+    @PATCH("api/v1/caregiver-requests/cancel/{request_id}")
+    Call<ResponseBody> cancelCaregiverRequest(
+            @Path("request_id") String requestId
+    );
+
+    // Caregiver: Profile
+    @GET("api/v1/auth/caregiver/me")
+    Call<CaregiverProfileResponse> getCaregiverProfile();
 }

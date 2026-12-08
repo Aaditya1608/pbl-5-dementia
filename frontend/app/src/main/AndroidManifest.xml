@@ -49,8 +49,7 @@
             android:windowSoftInputMode="adjustResize" />
         <activity
             android:name=".dashboard.caregiver.CaregiverDashboardActivity"
-            android:exported="false"
-            android:windowSoftInputMode="adjustResize" />
+            android:exported="false" />
         <activity
             android:name=".games.Game1Activity"
             android:exported="false"
@@ -84,6 +83,7 @@
         <activity
             android:name=".dashboard.patient.GameHistoryDetailsActivity"
             android:exported="false" />
+
     </application>
 
 </manifest>
