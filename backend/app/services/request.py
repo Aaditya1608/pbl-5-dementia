@@ -58,7 +58,8 @@ def caregiver_request(
     try:
         existing_request = db.query(CaregiverRequest).filter(
             CaregiverRequest.patient_id == patient_profile.id,
-            CaregiverRequest.caregiver_id == caregiver.id
+            CaregiverRequest.caregiver_id == caregiver.id,
+            CaregiverRequest.status == CaregiverRequestStatus.PENDING
         ).first()
 
         if existing_request:
