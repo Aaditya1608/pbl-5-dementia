@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">CameraApp</string>
+    <string name="app_name">SmaranSaathi</string>
 
     <string-array name="role">
         <item>Select a role</item>
@@ -123,4 +123,51 @@
     <string name="objrec_results_message_great">Well done! You recognised most objects correctly.</string>
     <string name="objrec_results_message_encouraging">Good effort! Keep practising to improve your score.</string>
     <string name="objrec_trophy_cd">Trophy icon</string>
+
+    <!-- Caregiver Individual Patient Analytics -->
+    <string name="analytics_title">Patient Analytics</string>
+    <string name="analytics_back_cd">Back to patients</string>
+    <string name="analytics_age_format">Age %1$d</string>
+    <string name="analytics_age_unavailable">Age unavailable</string>
+    <string name="analytics_dob_format">Born %1$s</string>
+    <string name="analytics_dob_unavailable">Date of birth unavailable</string>
+    <string name="analytics_email_unavailable">Email unavailable</string>
+
+    <string name="analytics_section_overview">Overview</string>
+    <string name="analytics_section_trends">Progress Trends</string>
+    <string name="analytics_section_games">Game-wise Performance</string>
+    <string name="analytics_section_reports">Daily Reports</string>
+
+    <string name="analytics_label_total_sessions">Total Sessions</string>
+    <string name="analytics_label_avg_accuracy">Average Accuracy</string>
+    <string name="analytics_label_avg_score">Average Score</string>
+    <string name="analytics_label_avg_duration">Average Duration</string>
+    <string name="analytics_label_total_attempts">Total Attempts</string>
+    <string name="analytics_label_total_mistakes">Total Mistakes</string>
+
+    <string name="analytics_interval_daily">Daily</string>
+    <string name="analytics_interval_weekly">Weekly</string>
+    <string name="analytics_change_dates">Change Dates</string>
+    <string name="analytics_last_7_days">Last 7 Days</string>
+    <string name="analytics_view_all">View All</string>
+
+    <string name="analytics_chart_accuracy_title">Average Accuracy (%)</string>
+    <string name="analytics_chart_score_title">Average Score</string>
+
+    <string name="analytics_retry">Retry</string>
+    <string name="analytics_overview_empty">No game sessions recorded yet.</string>
+    <string name="analytics_overview_error">Unable to load overview right now.</string>
+    <string name="analytics_trends_empty">No trend data available for the selected date range.</string>
+    <string name="analytics_trends_error">Unable to load progress trends right now.</string>
+    <string name="analytics_games_empty">No game-wise performance data recorded yet.</string>
+    <string name="analytics_games_error">Unable to load game performance right now.</string>
+    <string name="analytics_game_no_records">No sessions recorded for this game yet.</string>
+    <string name="analytics_reports_empty">No daily reports found for this period.</string>
+    <string name="analytics_reports_error">Unable to load daily reports right now.</string>
+
+    <string name="analytics_report_game_breakdown_label">Game Breakdown</string>
+    <string name="analytics_report_observation_label">Observation</string>
+    <string name="analytics_report_no_observation">No observation provided.</string>
+    <string name="analytics_not_available">N/A</string>
+    <string name="analytics_session_expired">Session expired. Please log in again.</string>
 </resources>

@@ -1,66 +1,196 @@
+
 package com.example.cameraapp.dashboard.caregiver.fragments;
 
 import android.os.Bundle;
-
-import androidx.fragment.app.Fragment;
-
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
+import android.widget.TextView;
+import android.widget.Toast;
+import android.content.Intent;
+
+import com.example.cameraapp.MainActivity;
+import com.example.cameraapp.auth.LoginActivity;
+import com.example.cameraapp.network.TokenManager;
+import androidx.annotation.NonNull;
+import androidx.annotation.Nullable;
+import androidx.fragment.app.Fragment;
 
 import com.example.cameraapp.R;
+import com.example.cameraapp.network.ApiService;
+import com.example.cameraapp.network.RetrofitClient;
+import com.example.cameraapp.network.caregiver.CaregiverProfileResponse;
+import com.google.android.material.button.MaterialButton;
 
-/**
- * A simple {@link Fragment} subclass.
- * Use the {@link CaregiverSettingsFragment#newInstance} factory method to
- * create an instance of this fragment.
- */
+import okhttp3.ResponseBody;
+import retrofit2.Call;
+import retrofit2.Callback;
+import retrofit2.Response;
+
 public class CaregiverSettingsFragment extends Fragment {
 
-    // TODO: Rename parameter arguments, choose names that match
-    // the fragment initialization parameters, e.g. ARG_ITEM_NUMBER
-    private static final String ARG_PARAM1 = "param1";
-    private static final String ARG_PARAM2 = "param2";
+    private TextView tvCaregiverName;
+    private TextView tvCaregiverEmail;
+    private TextView tvProfileName;
+    private TextView tvProfileEmail;
+    private TextView tvProfilePhone;
+    private MaterialButton btnLogout;
 
-    // TODO: Rename and change types of parameters
-    private String mParam1;
-    private String mParam2;
+    private ApiService apiService;
 
     public CaregiverSettingsFragment() {
         // Required empty public constructor
     }
 
-    /**
-     * Use this factory method to create a new instance of
-     * this fragment using the provided parameters.
-     *
-     * @param param1 Parameter 1.
-     * @param param2 Parameter 2.
-     * @return A new instance of fragment CaregiverSettingsFragment.
-     */
-    // TODO: Rename and change types and number of parameters
-    public static CaregiverSettingsFragment newInstance(String param1, String param2) {
-        CaregiverSettingsFragment fragment = new CaregiverSettingsFragment();
-        Bundle args = new Bundle();
-        args.putString(ARG_PARAM1, param1);
-        args.putString(ARG_PARAM2, param2);
-        fragment.setArguments(args);
-        return fragment;
+    @Nullable
+    @Override
+    public View onCreateView(
+            @NonNull LayoutInflater inflater,
+            @Nullable ViewGroup container,
+            @Nullable Bundle savedInstanceState) {
+
+        View view = inflater.inflate(
+                R.layout.fragment_caregiver_settings,
+                container,
+                false
+        );
+
+        tvCaregiverName = view.findViewById(R.id.tv_caregiver_name);
+        tvCaregiverEmail = view.findViewById(R.id.tv_caregiver_email);
+
+        tvProfileName = view.findViewById(R.id.tv_profile_name);
+        tvProfileEmail = view.findViewById(R.id.tv_profile_email);
+        tvProfilePhone = view.findViewById(R.id.tv_profile_phone);
+        btnLogout = view.findViewById(R.id.btn_logout);
+        btnLogout.setOnClickListener(v -> logout());
+
+        apiService = RetrofitClient.getApiService(requireContext());
+
+        fetchCaregiverProfile();
+
+        return view;
     }
 
-    @Override
-    public void onCreate(Bundle savedInstanceState) {
-        super.onCreate(savedInstanceState);
-        if (getArguments() != null) {
-            mParam1 = getArguments().getString(ARG_PARAM1);
-            mParam2 = getArguments().getString(ARG_PARAM2);
-        }
-    }
+    private void fetchCaregiverProfile() {
 
-    @Override
-    public View onCreateView(LayoutInflater inflater, ViewGroup container,
-                             Bundle savedInstanceState) {
-        // Inflate the layout for this fragment
-        return inflater.inflate(R.layout.fragment_caregiver_settings, container, false);
+        apiService.getCaregiverProfile().enqueue(
+                new Callback<CaregiverProfileResponse>() {
+
+                    @Override
+                    public void onResponse(
+                            @NonNull Call<CaregiverProfileResponse> call,
+                            @NonNull Response<CaregiverProfileResponse> response) {
+
+                        if (!isAdded()) return;
+
+                        if (response.isSuccessful() && response.body() != null) {
+
+                            CaregiverProfileResponse profile = response.body();
+
+                            String name = profile.getFull_name();
+                            String email = profile.getEmail();
+                            String phone = profile.getPhone_number();
+
+                            tvCaregiverName.setText(
+                                    name != null ? name : "Caregiver"
+                            );
+
+                            tvCaregiverEmail.setText(
+                                    email != null ? email : "Not available"
+                            );
+
+                            tvProfileName.setText(
+                                    name != null ? name : "Not available"
+                            );
+
+                            tvProfileEmail.setText(
+                                    email != null ? email : "Not available"
+                            );
+
+                            tvProfilePhone.setText(
+                                    phone != null && !phone.isEmpty()
+                                            ? phone
+                                            : "Not available"
+                            );
+
+                        } else {
+
+                            Toast.makeText(
+                                    requireContext(),
+                                    "Unable to load caregiver profile: "
+                                            + response.code(),
+                                    Toast.LENGTH_SHORT
+                            ).show();
+                        }
+                    }
+
+                    @Override
+                    public void onFailure(
+                            @NonNull Call<CaregiverProfileResponse> call,
+                            @NonNull Throwable t) {
+
+                        if (!isAdded()) return;
+
+                        Toast.makeText(
+                                requireContext(),
+                                "Network error: " + t.getMessage(),
+                                Toast.LENGTH_SHORT
+                        ).show();
+                    }
+                });
+    }
+    private void logout() {
+
+        btnLogout.setEnabled(false);
+
+        apiService.logoutUser().enqueue(new Callback<ResponseBody>() {
+
+            @Override
+            public void onResponse(
+                    @NonNull Call<ResponseBody> call,
+                    @NonNull Response<ResponseBody> response) {
+
+                if (!isAdded()) return;
+
+                // Clear local authentication data
+                TokenManager.clear(requireContext());
+
+                navigateToLogin();
+            }
+
+            @Override
+            public void onFailure(
+                    @NonNull Call<ResponseBody> call,
+                    @NonNull Throwable t) {
+
+                if (!isAdded()) return;
+
+                // Still clear the local session if the server is unreachable
+                TokenManager.clear(requireContext());
+
+                Toast.makeText(
+                        requireContext(),
+                        "Could not contact logout server. Logged out locally.",
+                        Toast.LENGTH_LONG
+                ).show();
+
+                navigateToLogin();
+            }
+        });
+    }
+    private void navigateToLogin() {
+
+        Intent intent = new Intent(
+                requireActivity(),
+                MainActivity.class
+        );
+
+        intent.setFlags(
+                Intent.FLAG_ACTIVITY_NEW_TASK |
+                        Intent.FLAG_ACTIVITY_CLEAR_TASK
+        );
+
+        startActivity(intent);
+        requireActivity().finish();
     }
 }

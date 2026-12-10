@@ -1,4 +1,5 @@
 package com.example.cameraapp.network;
+import com.example.cameraapp.network.caregiver.CancelCaregiverRequest;
 import com.example.cameraapp.network.gameprogress.GameProgressResponse;
 import com.example.cameraapp.network.games.GameRequest;
 import com.example.cameraapp.network.games.GameResponse;
@@ -9,6 +10,10 @@ import com.example.cameraapp.network.caregiver.CaregiverPatientResponse;
 import com.example.cameraapp.network.caregiver.OutgoingRequestResponse;
 import com.example.cameraapp.network.caregiver.CaregiverProfileResponse;
 import com.example.cameraapp.network.caregiver.CreateCaregiverRequest;
+import com.example.cameraapp.network.caregiver.analytics.PatientGamesAnalyticsResponse;
+import com.example.cameraapp.network.caregiver.analytics.PatientOverviewResponse;
+import com.example.cameraapp.network.caregiver.analytics.PatientReportsResponse;
+import com.example.cameraapp.network.caregiver.analytics.PatientTrendsResponse;
 
 import java.util.List;
 
@@ -78,12 +83,44 @@ public interface ApiService {
     );
 
     // Caregiver: Cancel outgoing request
+
     @PATCH("api/v1/caregiver-requests/cancel/{request_id}")
     Call<ResponseBody> cancelCaregiverRequest(
-            @Path("request_id") String requestId
+            @Path("request_id") String requestId,
+            @Body CancelCaregiverRequest request
     );
+
 
     // Caregiver: Profile
     @GET("api/v1/auth/caregiver/me")
     Call<CaregiverProfileResponse> getCaregiverProfile();
+
+    @POST("api/v1/auth/logout")
+    Call<ResponseBody> logoutUser();
+
+    // Caregiver: Individual patient analytics
+    @GET("api/v1/analytics/patients/{patient_id}/overview")
+    Call<PatientOverviewResponse> getPatientAnalyticsOverview(
+            @Path("patient_id") String patientId
+    );
+
+    @GET("api/v1/analytics/patients/{patient_id}/trends")
+    Call<PatientTrendsResponse> getPatientAnalyticsTrends(
+            @Path("patient_id") String patientId,
+            @Query("interval") String interval,
+            @Query("from_date") String fromDate,
+            @Query("to_date") String toDate
+    );
+
+    @GET("api/v1/analytics/patients/{patient_id}/games")
+    Call<PatientGamesAnalyticsResponse> getPatientAnalyticsGames(
+            @Path("patient_id") String patientId
+    );
+
+    @GET("api/v1/analytics/patients/{patient_id}/reports")
+    Call<PatientReportsResponse> getPatientAnalyticsReports(
+            @Path("patient_id") String patientId,
+            @Query("from_date") String fromDate,
+            @Query("to_date") String toDate
+    );
 }

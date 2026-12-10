@@ -1,7 +1,9 @@
 
 package com.example.cameraapp.dashboard.caregiver.fragments;
 
+import android.content.Intent;
 import android.os.Bundle;
+import android.os.SystemClock;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
@@ -17,6 +19,7 @@ import androidx.recyclerview.widget.RecyclerView;
 
 import com.example.cameraapp.R;
 import com.example.cameraapp.dashboard.caregiver.adapters.CaregiverPatientsAdapter;
+import com.example.cameraapp.dashboard.caregiver.analytics.activities.PatientAnalyticsActivity;
 import com.example.cameraapp.network.ApiService;
 import com.example.cameraapp.network.RetrofitClient;
 import com.example.cameraapp.network.caregiver.CaregiverPatientResponse;
@@ -33,8 +36,11 @@ public class CaregiverPatientsFragment extends Fragment {
     private ProgressBar progressBar;
     private TextView tvEmpty;
 
+    private static final long CLICK_DEBOUNCE_MS = 500L;
+
     private CaregiverPatientsAdapter adapter;
     private ApiService apiService;
+    private long lastPatientClickMs = 0L;
 
     public CaregiverPatientsFragment() {
         // Required empty public constructor
@@ -59,7 +65,7 @@ public class CaregiverPatientsFragment extends Fragment {
 
         rvPatients.setLayoutManager(new LinearLayoutManager(requireContext()));
 
-        adapter = new CaregiverPatientsAdapter();
+        adapter = new CaregiverPatientsAdapter(this::openPatientAnalytics);
         rvPatients.setAdapter(adapter);
 
         apiService = RetrofitClient.getApiService(requireContext());
@@ -130,5 +136,25 @@ public class CaregiverPatientsFragment extends Fragment {
                 ).show();
             }
         });
+    }
+
+    private void openPatientAnalytics(CaregiverPatientResponse patient) {
+        long now = SystemClock.elapsedRealtime();
+        if (now - lastPatientClickMs < CLICK_DEBOUNCE_MS) {
+            return;
+        }
+        lastPatientClickMs = now;
+
+        if (patient == null || patient.getId() == null || patient.getId().trim().isEmpty()) {
+            Toast.makeText(requireContext(), "Patient ID unavailable.", Toast.LENGTH_SHORT).show();
+            return;
+        }
+
+        Intent intent = new Intent(requireContext(), PatientAnalyticsActivity.class);
+        intent.putExtra(PatientAnalyticsActivity.EXTRA_PATIENT_ID, patient.getId());
+        intent.putExtra(PatientAnalyticsActivity.EXTRA_PATIENT_NAME, patient.getFull_name());
+        intent.putExtra(PatientAnalyticsActivity.EXTRA_PATIENT_EMAIL, patient.getEmail());
+        intent.putExtra(PatientAnalyticsActivity.EXTRA_PATIENT_DOB, patient.getDob());
+        startActivity(intent);
     }
 }

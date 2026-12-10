@@ -18,7 +18,20 @@ import java.util.List;
 public class CaregiverPatientsAdapter
         extends RecyclerView.Adapter<CaregiverPatientsAdapter.PatientViewHolder> {
 
+    public interface OnPatientClickListener {
+        void onPatientClick(CaregiverPatientResponse patient);
+    }
+
     private final List<CaregiverPatientResponse> patients = new ArrayList<>();
+    private final OnPatientClickListener listener;
+
+    public CaregiverPatientsAdapter() {
+        this(null);
+    }
+
+    public CaregiverPatientsAdapter(OnPatientClickListener listener) {
+        this.listener = listener;
+    }
 
     public void setPatients(List<CaregiverPatientResponse> newPatients) {
         patients.clear();
@@ -57,6 +70,12 @@ public class CaregiverPatientsAdapter
         } else {
             holder.tvDob.setText("Date of Birth: Not available");
         }
+
+        holder.itemView.setOnClickListener(v -> {
+            if (listener != null) {
+                listener.onPatientClick(patient);
+            }
+        });
     }
 
     @Override

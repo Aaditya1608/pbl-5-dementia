@@ -51,6 +51,9 @@
             android:name=".dashboard.caregiver.CaregiverDashboardActivity"
             android:exported="false" />
         <activity
+            android:name=".dashboard.caregiver.analytics.activities.PatientAnalyticsActivity"
+            android:exported="false" />
+        <activity
             android:name=".games.Game1Activity"
             android:exported="false"
             android:windowSoftInputMode="adjustResize" />

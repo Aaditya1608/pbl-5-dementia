@@ -3,6 +3,7 @@
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
     tools:context=".dashboard.patient.fragments.ProfileFragment">
 
     <!-- TODO: Update blank fragment layout -->
@@ -37,7 +38,7 @@
         android:layout_height="45dp"
         android:layout_marginLeft="200dp"
         android:layout_marginTop="280dp"
-        android:text=""
+        android:text="patient@gmail.com"
         android:textSize="20sp" />
 
     <TextView
@@ -46,7 +47,7 @@
         android:layout_height="45dp"
         android:layout_marginLeft="200dp"
         android:layout_marginTop="200dp"
-        android:text=""
+        android:text="Patient FullName"
         android:textSize="20sp" />
 
     <TextView
@@ -63,7 +64,21 @@
         android:layout_height="45dp"
         android:layout_marginLeft="200dp"
         android:layout_marginTop="360dp"
-        android:text=""
+        android:text="YYYY-MM-DD"
         android:textSize="20sp" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btn_logoutP"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="430dp"
+        android:layout_marginBottom="20dp"
+        android:backgroundTint="#D32F2F"
+        android:text="Logout"
+        android:textAllCaps="false"
+        android:textColor="@android:color/white"
+        android:textSize="16sp"
+        app:icon="@drawable/ic_logout"
+        app:iconTint="@android:color/white" />
 
 </FrameLayout>

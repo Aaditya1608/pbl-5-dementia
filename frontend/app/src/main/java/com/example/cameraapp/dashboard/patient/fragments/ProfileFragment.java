@@ -1,7 +1,9 @@
 package com.example.cameraapp.dashboard.patient.fragments;
 
+import android.content.Intent;
 import android.os.Bundle;
 
+import androidx.annotation.NonNull;
 import androidx.fragment.app.Fragment;
 
 import android.util.Log;
@@ -11,11 +13,15 @@ import android.view.ViewGroup;
 import android.widget.TextView;
 import android.widget.Toast;
 
+import com.example.cameraapp.MainActivity;
 import com.example.cameraapp.R;
 import com.example.cameraapp.network.ApiService;
 import com.example.cameraapp.network.RetrofitClient;
+import com.example.cameraapp.network.TokenManager;
 import com.example.cameraapp.network.profile.PatientProfileResponse;
+import com.google.android.material.button.MaterialButton;
 
+import okhttp3.ResponseBody;
 import retrofit2.Call;
 import retrofit2.Callback;
 import retrofit2.Response;
@@ -35,6 +41,9 @@ public class ProfileFragment extends Fragment {
     // TODO: Rename and change types of parameters
     private String mParam1;
     private String mParam2;
+    private MaterialButton btnLogout;
+
+    private ApiService apiService;
 
     public ProfileFragment() {
         // Required empty public constructor
@@ -74,7 +83,10 @@ public class ProfileFragment extends Fragment {
         ppDob = view.findViewById(R.id.ppDob);
         ppEmail = view.findViewById(R.id.ppEmail);
         ppFullName = view.findViewById(R.id.ppFullName);
+        btnLogout = view.findViewById(R.id.btn_logoutP);
+        btnLogout.setOnClickListener(v -> logout());
 
+        apiService = RetrofitClient.getApiService(requireContext());
         getPatientProfile();
         return view;
     }
@@ -128,5 +140,59 @@ public class ProfileFragment extends Fragment {
                 ).show();
             }
         });
+    }
+    private void logout() {
+
+        btnLogout.setEnabled(false);
+
+        apiService.logoutUser().enqueue(new Callback<ResponseBody>() {
+
+            @Override
+            public void onResponse(
+                    @NonNull Call<ResponseBody> call,
+                    @NonNull Response<ResponseBody> response) {
+
+                if (!isAdded()) return;
+
+                // Clear local authentication data
+                TokenManager.clear(requireContext());
+
+                navigateToLogin();
+            }
+
+            @Override
+            public void onFailure(
+                    @NonNull Call<ResponseBody> call,
+                    @NonNull Throwable t) {
+
+                if (!isAdded()) return;
+
+                // Still clear the local session if the server is unreachable
+                TokenManager.clear(requireContext());
+
+                Toast.makeText(
+                        requireContext(),
+                        "Could not contact logout server. Logged out locally.",
+                        Toast.LENGTH_LONG
+                ).show();
+
+                navigateToLogin();
+            }
+        });
+    }
+    private void navigateToLogin() {
+
+        Intent intent = new Intent(
+                requireActivity(),
+                MainActivity.class
+        );
+
+        intent.setFlags(
+                Intent.FLAG_ACTIVITY_NEW_TASK |
+                        Intent.FLAG_ACTIVITY_CLEAR_TASK
+        );
+
+        startActivity(intent);
+        requireActivity().finish();
     }
 }

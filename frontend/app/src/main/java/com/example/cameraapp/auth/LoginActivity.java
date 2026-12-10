@@ -2,6 +2,7 @@ package com.example.cameraapp.auth;
 
 import android.content.Intent;
 import android.os.Bundle;
+import android.util.Log;
 import android.widget.Button;
 import android.widget.EditText;
 import android.widget.Toast;
@@ -94,6 +95,19 @@ public class LoginActivity extends AppCompatActivity {
                                             LoginActivity.this,
                                             result.getProfileId()
                                     );
+                                    Log.d("AUTH_DEBUG", "========== PATIENT LOGIN ==========");
+                                    Log.d("AUTH_DEBUG", "Role: " + result.getRole());
+
+                                    String savedToken = TokenManager.getToken(LoginActivity.this);
+
+                                    Log.d("AUTH_DEBUG", "Token saved: " + (savedToken != null));
+                                    Log.d("AUTH_DEBUG", "Token length: " +
+                                            (savedToken != null ? savedToken.length() : 0));
+
+                                    Log.d("AUTH_DEBUG", "Patient ID: " +
+                                            TokenManager.getPatientId(LoginActivity.this));
+
+                                    Log.d("AUTH_DEBUG", "===================================");
 
                                     Intent intent = new Intent(
                                             LoginActivity.this,
